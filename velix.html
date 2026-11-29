@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="canonical" href="https://chiranjeevdeka.com/velix.html">
 
-  <meta name="description" content="VELIX case study: a mobile banking app designed by Chiranjeev Deka, with competitor research, core user flows, a design system of 30+ components and 18+ high-fidelity screens.">
+  <meta name="description" content="VELIX case study: a mobile banking app designed by Chiranjeev Deka. 20 screens, three prototyped flows with error states, and a design system of colour tokens, text styles and components in Figma.">
   <meta name="author" content="Chiranjeev Deka">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#f2f3f5" media="(prefers-color-scheme: light)">
@@ -21,7 +21,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Chiranjeev Deka">
   <meta property="og:title" content="VELIX — Banking App UI/UX Case Study">
-  <meta property="og:description" content="A mobile banking app that makes everyday money tasks faster and clearer.">
+  <meta property="og:description" content="A mobile banking app that makes everyday money tasks faster and clearer. 20 screens, a prototype and a design system.">
   <meta property="og:url" content="https://chiranjeevdeka.com/velix.html">
   <meta property="og:image" content="https://chiranjeevdeka.com/assets/images/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -56,27 +56,25 @@
       <div class="container">
         <p class="crumbs"><a href="/projects">Work</a> <span aria-hidden="true">/</span> Mobile banking app</p>
         <h1 class="display-1">VELIX</h1>
-        <p class="lead">A mobile banking app that makes everyday money tasks faster, clearer and easier to trust.</p>
+        <p class="lead">A mobile banking app that makes everyday money tasks faster, clearer and easier to trust, designed end to end in Figma with a working prototype and its own design system.</p>
 
         <dl class="case-facts">
           <div><dt>Role</dt><dd>UI/UX and product design</dd></div>
-          <div><dt>Timeline</dt><dd>4 weeks, 2026</dd></div>
+          <div><dt>Year</dt><dd>2026</dd></div>
           <div><dt>Tools</dt><dd>Figma, FigJam, Photoshop</dd></div>
           <div><dt>Platform</dt><dd>Android and iOS</dd></div>
         </dl>
 
         <dl class="numbers">
-          <div><dt>Screens</dt><dd>18+</dd></div>
-          <div><dt>Components</dt><dd>30+</dd></div>
-          <div><dt>Core flows</dt><dd>5</dd></div>
-          <div><dt>Design system</dt><dd>1</dd></div>
+          <div><dt>Screens</dt><dd>20</dd></div>
+          <div><dt>Prototype flows</dt><dd>3</dd></div>
+          <div><dt>Components</dt><dd>16</dd></div>
+          <div><dt>Colour tokens</dt><dd>11</dd></div>
         </dl>
       </div>
-      <div class="case-cover case-cover--phones container">
-        <img src="/assets/images/dashboard.webp" alt="VELIX dashboard showing total balance and quick actions" width="393" height="852" fetchpriority="high">
-        <img src="/assets/images/transfer.webp" alt="VELIX transfer to beneficiary screen" width="393" height="852">
-        <img src="/assets/images/transactions.webp" alt="VELIX transaction history screen" width="393" height="852">
-      </div>
+      <figure class="case-cover container">
+        <img src="/assets/images/velix/cover.webp" alt="VELIX cover: the Home, Transfer and Transfer Successful screens next to the app name" width="1600" height="900" fetchpriority="high">
+      </figure>
     </header>
 
     <section class="chapter" aria-labelledby="problem">
@@ -84,7 +82,7 @@
         <h2 id="problem">The problem</h2>
         <div class="chapter-body">
           <p>Banking apps pack in so many services that common tasks, like checking a balance or sending money, take longer than they should.</p>
-          <p>VELIX cuts the interface down to what people do most: check balances, transfer money and keep an eye on transactions.</p>
+          <p>VELIX cuts the interface down to what people do most: check balances, transfer money and keep an eye on transactions, without losing the reassurance a bank needs to give.</p>
         </div>
       </div>
     </section>
@@ -96,8 +94,8 @@
           <ul class="points">
             <li><h3>Clarity</h3><p>Important information is visible right away.</p></li>
             <li><h3>Speed</h3><p>Fewer steps for common money tasks.</p></li>
-            <li><h3>Trust</h3><p>Consistent feedback so every action feels reliable.</p></li>
-            <li><h3>Room to grow</h3><p>Reusable components for future features.</p></li>
+            <li><h3>Trust</h3><p>Clear feedback for every action, including when something fails.</p></li>
+            <li><h3>Room to grow</h3><p>A design system that new features can build on.</p></li>
           </ul>
         </div>
       </div>
@@ -134,42 +132,23 @@
         <h2 id="decisions">Key decisions</h2>
         <div class="chapter-body">
           <ul class="points">
-            <li><h3>Balance first</h3><p>The account balance anchors the dashboard.</p></li>
+            <li><h3>Balance first</h3><p>The account balance anchors the Home screen.</p></li>
             <li><h3>Less noise</h3><p>Secondary information is kept to a minimum.</p></li>
-            <li><h3>Clear main actions</h3><p>Transfer and Scan QR get the most prominent spots.</p></li>
-            <li><h3>A readable dark theme</h3><p>Controlled contrast keeps the hierarchy easy to scan.</p></li>
+            <li><h3>Clear main actions</h3><p>Transfer, Pay Bills and Cards sit one tap from Home.</p></li>
+            <li><h3>Confirm before money moves</h3><p>A review step and a swipe to confirm prevent accidental transfers.</p></li>
           </ul>
           <h3 class="chapter-sub">The core journey</h3>
           <ol class="flow">
             <li>Log in</li>
-            <li>Dashboard</li>
-            <li>Transfer</li>
-            <li>Amount</li>
-            <li>Confirm</li>
+            <li>Verify OTP</li>
+            <li>Create PIN</li>
+            <li>Home</li>
+            <li>Choose payee</li>
+            <li>Enter amount</li>
+            <li>Review</li>
+            <li>Swipe to confirm</li>
             <li>Success</li>
           </ol>
-        </div>
-      </div>
-    </section>
-
-    <section class="chapter" aria-labelledby="system">
-      <div class="container chapter-grid">
-        <h2 id="system">Design system</h2>
-        <div class="chapter-body">
-          <p>Colours, type, buttons, inputs, cards, icons and spacing are defined once and reused across every screen. These are the core colours, taken from the final designs.</p>
-          <ul class="swatches">
-            <li><span class="swatch swatch--night"></span><strong>Night</strong><code>#010A18</code></li>
-            <li><span class="swatch swatch--surface"></span><strong>Surface</strong><code>#0E1524</code></li>
-            <li><span class="swatch swatch--raised"></span><strong>Raised</strong><code>#1A2845</code></li>
-            <li><span class="swatch swatch--muted"></span><strong>Muted text</strong><code>#4C5B76</code></li>
-            <li><span class="swatch swatch--primary"></span><strong>Primary</strong><code>#003CC0</code></li>
-            <li><span class="swatch swatch--accent"></span><strong>Accent</strong><code>#246CE4</code></li>
-          </ul>
-          <h3 class="chapter-sub">What’s in the app</h3>
-          <ul class="chips">
-            <li>Sign-up</li><li>Secure login</li><li>PIN verification</li><li>Dashboard</li><li>Money transfer</li>
-            <li>Transaction history</li><li>Card management</li><li>Notifications</li><li>Profile</li><li>Payment confirmation</li>
-          </ul>
         </div>
       </div>
     </section>
@@ -179,16 +158,100 @@
         <div class="chapter-grid">
           <h2 id="screens">Final screens</h2>
           <div class="chapter-body">
-            <p>With the system in place, I refined each screen for clarity, consistency and accessibility. Select a screen to see it larger.</p>
+            <p>Twenty screens across four parts of the app. Select a screen to see it larger.</p>
           </div>
         </div>
+
+        <h3 class="shots-title">Onboarding and security</h3>
         <div class="shots shots--phones">
-          <button class="shot" type="button" data-lightbox="/assets/images/dashboard.webp" data-caption="Dashboard"><img src="/assets/images/dashboard.webp" alt="VELIX dashboard" width="393" height="852" loading="lazy"><span>Dashboard</span></button>
-          <button class="shot" type="button" data-lightbox="/assets/images/transfer.webp" data-caption="Transfer money"><img src="/assets/images/transfer.webp" alt="VELIX transfer money screen" width="393" height="852" loading="lazy"><span>Transfer money</span></button>
-          <button class="shot" type="button" data-lightbox="/assets/images/transactions.webp" data-caption="Transactions"><img src="/assets/images/transactions.webp" alt="VELIX transactions screen" width="393" height="852" loading="lazy"><span>Transactions</span></button>
-          <button class="shot" type="button" data-lightbox="/assets/images/cards.webp" data-caption="Cards"><img src="/assets/images/cards.webp" alt="VELIX cards screen" width="393" height="852" loading="lazy"><span>Cards</span></button>
-          <button class="shot" type="button" data-lightbox="/assets/images/profile.webp" data-caption="Profile"><img src="/assets/images/profile.webp" alt="VELIX profile screen" width="393" height="852" loading="lazy"><span>Profile</span></button>
-          <button class="shot" type="button" data-lightbox="/assets/images/payment-success.webp" data-caption="Payment successful"><img src="/assets/images/payment-success.webp" alt="VELIX payment successful screen" width="393" height="865" loading="lazy"><span>Payment successful</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/login.webp" data-caption="Log in with a mobile number"><img src="/assets/images/velix/login.webp" alt="VELIX login screen with a mobile number field" width="393" height="852" loading="lazy"><span>Log in</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/otp.webp" data-caption="Verify the one-time code"><img src="/assets/images/velix/otp.webp" alt="VELIX OTP verification screen with six code boxes" width="393" height="852" loading="lazy"><span>Verify OTP</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/create-pin.webp" data-caption="Create a 4-digit PIN"><img src="/assets/images/velix/create-pin.webp" alt="VELIX create PIN screen with four PIN boxes" width="393" height="852" loading="lazy"><span>Create PIN</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/wrong-pin.webp" data-caption="Incorrect PIN, with attempts left and Forgot PIN"><img src="/assets/images/velix/wrong-pin.webp" alt="VELIX enter PIN screen showing an incorrect PIN error" width="393" height="852" loading="lazy"><span>Incorrect PIN</span></button>
+        </div>
+
+        <h3 class="shots-title">Home and money</h3>
+        <div class="shots shots--phones">
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/home.webp" data-caption="Home"><img src="/assets/images/velix/home.webp" alt="VELIX home screen with total balance, quick actions and recent transactions" width="393" height="852" loading="lazy"><span>Home</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/notifications.webp" data-caption="Notifications"><img src="/assets/images/velix/notifications.webp" alt="VELIX notifications screen with payment, salary, security and bill alerts" width="393" height="852" loading="lazy"><span>Notifications</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/payments.webp" data-caption="Payments"><img src="/assets/images/velix/payments.webp" alt="VELIX payments screen with UPI, IMPS, NEFT, RTGS, beneficiaries and bill payments" width="393" height="852" loading="lazy"><span>Payments</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/investments.webp" data-caption="Investments"><img src="/assets/images/velix/investments.webp" alt="VELIX investments screen with fixed deposit, index fund and digital gold holdings" width="393" height="852" loading="lazy"><span>Investments</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/cards.webp" data-caption="Cards"><img src="/assets/images/velix/cards.webp" alt="VELIX cards screen with card controls" width="393" height="852" loading="lazy"><span>Cards</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/history.webp" data-caption="Transaction history"><img src="/assets/images/velix/history.webp" alt="VELIX transaction history with filters and grouped transactions" width="393" height="852" loading="lazy"><span>History</span></button>
+        </div>
+
+        <h3 class="shots-title">Send money</h3>
+        <div class="shots shots--phones">
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/beneficiaries.webp" data-caption="Choose a beneficiary"><img src="/assets/images/velix/beneficiaries.webp" alt="VELIX beneficiaries list" width="393" height="852" loading="lazy"><span>Beneficiaries</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/add-beneficiary.webp" data-caption="Add a beneficiary"><img src="/assets/images/velix/add-beneficiary.webp" alt="VELIX add beneficiary form" width="393" height="852" loading="lazy"><span>Add beneficiary</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/transfer.webp" data-caption="Enter the amount"><img src="/assets/images/velix/transfer.webp" alt="VELIX transfer screen with transfer type and amount" width="393" height="852" loading="lazy"><span>Enter amount</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/review.webp" data-caption="Review, then swipe to confirm"><img src="/assets/images/velix/review.webp" alt="VELIX review transfer screen with swipe to confirm" width="393" height="852" loading="lazy"><span>Review</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/success.webp" data-caption="Transfer successful"><img src="/assets/images/velix/success.webp" alt="VELIX transfer successful screen with receipt details" width="393" height="852" loading="lazy"><span>Success</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/velix/failed.webp" data-caption="Transfer failed, with no money debited"><img src="/assets/images/velix/failed.webp" alt="VELIX transfer failed screen with a try again button" width="393" height="852" loading="lazy"><span>Failed</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" aria-labelledby="edge">
+      <div class="container chapter-grid">
+        <h2 id="edge">When things go wrong</h2>
+        <div class="chapter-body">
+          <p>Money apps are judged on their worst moments, so I designed those too.</p>
+          <ul class="points points--3">
+            <li><h3>Incorrect PIN</h3><p>Shows attempts left and offers Forgot PIN, instead of a dead end.</p></li>
+            <li><h3>Failed transfer</h3><p>States clearly that no money was debited, with Try again and Contact support.</p></li>
+            <li><h3>Missing OTP</h3><p>A resend timer tells people when they can ask for a new code.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" aria-labelledby="system">
+      <div class="container chapter-grid">
+        <h2 id="system">Design system</h2>
+        <div class="chapter-body">
+          <p>Every screen is built on one system in Figma: colour variables, text styles and components with variants. Colours and type are bound to these tokens, so a change in one place updates every screen.</p>
+          <ul class="swatches">
+            <li><span class="swatch swatch--night"></span><strong>Background</strong><code>#010A18</code></li>
+            <li><span class="swatch swatch--surface"></span><strong>Surface</strong><code>#111827</code></li>
+            <li><span class="swatch swatch--border"></span><strong>Border</strong><code>#20293A</code></li>
+            <li><span class="swatch swatch--primary"></span><strong>Primary</strong><code>#0646C1</code></li>
+            <li><span class="swatch swatch--accent"></span><strong>Accent</strong><code>#286FEE</code></li>
+            <li><span class="swatch swatch--success"></span><strong>Success</strong><code>#10B981</code></li>
+            <li><span class="swatch swatch--error"></span><strong>Error</strong><code>#EF4444</code></li>
+            <li><span class="swatch swatch--warning"></span><strong>Warning</strong><code>#F59E0B</code></li>
+            <li><span class="swatch swatch--muted"></span><strong>Secondary text</strong><code>#9CA3AF</code></li>
+          </ul>
+          <dl class="numbers">
+            <div><dt>Colour tokens</dt><dd>11</dd></div>
+            <div><dt>Text styles</dt><dd>10</dd></div>
+            <div><dt>Components</dt><dd>16</dd></div>
+            <div><dt>Variants</dt><dd>37</dd></div>
+          </dl>
+          <h3 class="chapter-sub">Components</h3>
+          <ul class="chips">
+            <li>Button</li><li>Input</li><li>PIN box</li><li>Filter chip</li><li>Status badge</li><li>Status icon</li><li>Toggle</li><li>Avatar</li>
+            <li>Tab item</li><li>Back button</li><li>Quick actions</li><li>Segmented control</li><li>Swipe to confirm</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" aria-labelledby="prototype">
+      <div class="container chapter-grid">
+        <h2 id="prototype">Prototype</h2>
+        <div class="chapter-body">
+          <p>The Figma prototype links all 20 screens across three flows, with 59 interactions: new user onboarding, a returning user who enters the wrong PIN, and sending money.</p>
+          <ul class="points points--3">
+            <li><h3>Smart Animate</h3><p>States of the same screen, like entering a PIN, animate in place.</p></li>
+            <li><h3>Spring animation</h3><p>The success and error icons pop in with a spring when the result appears.</p></li>
+            <li><h3>Swipe to confirm</h3><p>Dragging the slider completes the transfer, just like the real app would.</p></li>
+          </ul>
+          <p class="hint">Tip: on the Review screen, press <kbd>F</kbd> to see the failed transfer state.</p>
+          <div class="chapter-actions">
+            <a class="btn btn-primary" href="https://www.figma.com/proto/RUbV7QR14EIUo0KyuSrz0a/VELIX-Banking-App?node-id=3-5&amp;starting-point-node-id=3%3A5&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Play the prototype</a>
+            <a class="btn btn-secondary" href="https://www.figma.com/design/RUbV7QR14EIUo0KyuSrz0a/VELIX-Banking-App?node-id=0-1&amp;t=E9kWwuvUDdPuyXvy-1" target="_blank" rel="noopener noreferrer">Open the Figma file</a>
+          </div>
         </div>
       </div>
     </section>
@@ -198,17 +261,14 @@
         <h2 id="result">Result</h2>
         <div class="chapter-body">
           <ul class="points">
-            <li><h3>A complete journey</h3><p>From sign-in through to a confirmed payment.</p></li>
-            <li><h3>A reusable system</h3><p>Components and styles that scale to new features.</p></li>
-            <li><h3>18+ screens</h3><p>One consistent mobile experience.</p></li>
-            <li><h3>A working prototype</h3><p>Key screens linked into a realistic flow in Figma.</p></li>
+            <li><h3>A complete journey</h3><p>From first login to a confirmed payment, including the failure paths.</p></li>
+            <li><h3>A reusable system</h3><p>Tokens, text styles and components that scale to new features.</p></li>
+            <li><h3>20 consistent screens</h3><p>One visual language across onboarding, money and account.</p></li>
+            <li><h3>A working prototype</h3><p>Three flows anyone can click through in Figma.</p></li>
           </ul>
           <blockquote class="note">
-            <p><strong>What I’d do next.</strong> Run usability tests with real users, refine onboarding, and add budgeting and spending insights.</p>
+            <p><strong>What I’d do next.</strong> Run usability tests with real users, refine onboarding based on what they struggle with, and add budgeting and spending insights.</p>
           </blockquote>
-          <div class="chapter-actions">
-            <a class="btn btn-primary" href="https://www.figma.com/design/RUbV7QR14EIUo0KyuSrz0a/VELIX-Banking-App?node-id=0-1&amp;t=E9kWwuvUDdPuyXvy-1" target="_blank" rel="noopener noreferrer">Open the Figma prototype</a>
-          </div>
         </div>
       </div>
     </section>

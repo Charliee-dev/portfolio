@@ -822,6 +822,25 @@ p { text-wrap: pretty; }
 .shots--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .shots--phones { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 
+.shots-title {
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+  font-size: 1.125rem;
+}
+.shots-title + .shots { margin-top: 16px; }
+
+.hint { color: var(--ink-2); font-size: 0.9375rem; }
+kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 1px 6px;
+  border: 1px solid var(--rule);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: var(--paper);
+  font: 600 0.8125rem/1.4 var(--font-body);
+  text-align: center;
+}
+
 .shot {
   display: grid;
   overflow: hidden;
@@ -862,11 +881,14 @@ p { text-wrap: pretty; }
 .swatches code { color: var(--ink-3); font-family: ui-monospace, Consolas, monospace; font-size: 0.8125rem; }
 .swatch { height: 64px; margin-bottom: 8px; border: 1px solid var(--rule); border-radius: var(--radius); }
 .swatch--night { background: #010a18; }
-.swatch--surface { background: #0e1524; }
-.swatch--raised { background: #1a2845; }
-.swatch--muted { background: #4c5b76; }
-.swatch--primary { background: #003cc0; }
-.swatch--accent { background: #246ce4; }
+.swatch--surface { background: #111827; }
+.swatch--border { background: #20293a; }
+.swatch--primary { background: #0646c1; }
+.swatch--accent { background: #286fee; }
+.swatch--success { background: #10b981; }
+.swatch--error { background: #ef4444; }
+.swatch--warning { background: #f59e0b; }
+.swatch--muted { background: #9ca3af; }
 
 .note {
   padding: 20px 24px;
