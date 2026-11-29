@@ -4,152 +4,184 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; img-src 'self'; font-src 'self'; style-src 'self'; style-src-elem 'self'; style-src-attr 'none'; script-src 'self' 'sha256-Lzj/FOhJ6SY5LnOLCq6S9bO6aqmGLtaTl5YvFV21X2o='; connect-src 'self'; upgrade-insecure-requests;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; img-src 'self'; font-src 'self'; style-src 'self'; style-src-elem 'self'; style-src-attr 'none'; script-src 'self'; connect-src 'self'; upgrade-insecure-requests;">
 
-  <title>About — Chiranjeev Deka</title>
+  <title>About — Chiranjeev Deka, UI/UX Designer and Front-End Developer</title>
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="canonical" href="https://chiranjeevdeka.com/about">
 
-  <meta name="description" content="About Chiranjeev Deka, UI/UX designer and front-end developer creating thoughtful digital experiences.">
+  <meta name="description" content="About Chiranjeev Deka, a UI/UX designer and front-end developer in Guwahati, India, working remotely with clients and teams worldwide.">
   <meta name="author" content="Chiranjeev Deka">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#f5f5f7">
+  <meta name="theme-color" content="#f2f3f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1d20" media="(prefers-color-scheme: dark)">
 
-  <link rel="stylesheet" href="/css/minimal.css">
-  <link rel="stylesheet" href="/css/portfolio-theme.css">
-  <link rel="stylesheet" href="/css/portfolio-utilities.css">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Chiranjeev Deka">
+  <meta property="og:title" content="About Chiranjeev Deka">
+  <meta property="og:description" content="UI/UX designer and front-end developer working remotely with clients and teams worldwide.">
+  <meta property="og:url" content="https://chiranjeevdeka.com/about">
+  <meta property="og:image" content="https://chiranjeevdeka.com/assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://chiranjeevdeka.com/assets/images/og-image.png">
+
+  <link rel="stylesheet" href="/css/site.css">
 </head>
 
 <body>
-  <div class="progress-bar" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="navbar" role="banner">
+  <header class="navbar">
     <div class="nav-inner">
-      <nav class="nav-links" aria-label="Main navigation">
-        <a class="nav-mark" href="/" aria-label="Chiranjeev Deka home">CD<span aria-hidden="true">.</span></a>
-        <a href="/projects">Projects</a>
+      <a class="brand" href="/" aria-label="Chiranjeev Deka, home"><span class="brand-mark" aria-hidden="true">CD</span><span class="brand-name">Chiranjeev Deka</span></a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/projects">Work</a>
         <a href="/about" aria-current="page">About</a>
+        <a class="nav-optional" href="/#process">Process</a>
+        <a class="nav-optional" href="/assets/Chiranjeev_Deka_UIUX_Resume.pdf">Résumé</a>
       </nav>
-
       <div class="nav-actions">
-        <div class="availability" aria-label="Availability">
-          <span class="availability-label">Available for</span>
-          <span class="availability-status">UI/UX Internships</span>
-        </div>
+        <span class="status">Available for work</span>
         <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.2A8.5 8.5 0 0 1 8.8 3.5 8.5 8.5 0 1 0 20.5 15.2Z"/></svg></button>
-        <a href="/assets/Chiranjeev_Deka_UIUX_Resume.pdf" download class="resume-btn">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-            <polyline points="7 10 12 15 17 10" />
-            <line x1="12" y1="15" x2="12" y2="3" />
-          </svg>
-          <span>Resume</span>
-        </a>
+        <a class="btn btn-primary btn-small" href="#contact">Contact</a>
       </div>
     </div>
   </header>
 
-  <main>
-    <!-- About Hero -->
-    <section class="hero reveal" aria-labelledby="about-title">
-      <div class="container hero-content about-intro">
-        <div class="hero-badge">Independent designer · Guwahati, India</div>
-
-        <h1 id="about-title" class="display-1">Chiranjeev<br><span>Deka</span></h1>
-
-        <p class="lead">I design clear, useful digital products for web and mobile, then bring those ideas to life in code.</p>
-
-        <p class="body-lg about-supporting-copy">I bring product thinking, visual design, and interaction together to shape polished experiences from the first idea through to the finished interface.</p>
-
-        <div class="about-skills" aria-label="Areas of practice">
-          <span>Product design</span>
-          <span>UI/UX</span>
-          <span>Front-end development</span>
-          <span>Interaction design</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Design Philosophy -->
-    <section class="section reveal" aria-labelledby="philosophy-title">
+  <main id="main">
+    <section class="page-intro" aria-labelledby="about-title">
       <div class="container">
-        <header class="section-header">
-          <span class="section-label">How I work</span>
-          <h2 id="philosophy-title" class="display-3">Design philosophy</h2>
+        <h1 id="about-title" class="display-1">Hi, I’m Chiranjeev.</h1>
+        <p class="lead">A UI/UX designer and front-end developer from Guwahati, India. I design products people find easy to use, and I build them myself, so the details survive all the way to the browser.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="story-title">
+      <div class="container about-grid">
+        <h2 id="story-title" class="display-3">What I do</h2>
+        <div class="prose">
+          <p>I work across the whole product: <strong>research and user flows, wireframes, visual design and front-end code.</strong> Being able to build what I design means fewer surprises at handoff and interfaces that behave the way they were meant to.</p>
+          <p>My most complete project so far is <a class="text-link" href="/noire.html">NOIRE</a>, a fashion e-commerce store I designed in Figma and then built end to end, including accounts, cart, Razorpay payments and an admin dashboard. <a class="text-link" href="/velix.html">VELIX</a> is a mobile banking concept with 18+ screens and its own design system.</p>
+          <p>I’m currently studying at ZICA in Guwahati and taking on freelance work alongside. I work remotely and am happy to fit my schedule around yours, whether you’re in Europe, North America, the Middle East or Asia-Pacific.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="principles-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="principles-title" class="display-3">How I work</h2>
         </header>
-
-        <div class="grid grid-3 principles-grid">
-          <article class="principle reveal">
-            <span class="principle-number">01</span>
+        <div class="principles">
+          <article class="principle">
             <h3>Start with people</h3>
-            <p>I think through user goals, the product structure, and the details that make an interface feel natural.</p>
+            <p>I begin with who uses the product and what they’re trying to get done, then shape the structure around that before any pixels.</p>
           </article>
-
-          <article class="principle reveal">
-            <span class="principle-number">02</span>
+          <article class="principle">
             <h3>Make details count</h3>
-            <p>Clear hierarchy, thoughtful visual systems, and purposeful motion help each screen feel connected and easy to follow.</p>
+            <p>Clear hierarchy, consistent components and purposeful motion make every screen feel connected and easy to follow.</p>
           </article>
-
-          <article class="principle reveal">
-            <span class="principle-number">03</span>
-            <h3>Build it real</h3>
-            <p>I also work in front-end code, which helps me carry design decisions through to responsive, working interfaces.</p>
+          <article class="principle">
+            <h3>Build it for real</h3>
+            <p>Working in code lets me carry design decisions through to responsive, accessible interfaces, and talk easily with your developers.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="contact-cta reveal" aria-labelledby="contact-title">
-      <div class="container contact-cta-inner">
-        <div>
-          <span class="section-label">Get in touch</span>
-          <h2 id="contact-title">Have a project<br>in mind?</h2>
+    <section class="section" aria-labelledby="experience-title">
+      <div class="container about-grid">
+        <h2 id="experience-title" class="display-3">Experience and education</h2>
+        <ol class="timeline">
+          <li>
+            <span class="when">Now</span>
+            <div><h3>Open to freelance and full-time work</h3><p>Available for remote UI/UX design and front-end development projects and roles.</p></div>
+          </li>
+          <li>
+            <span class="when">2026</span>
+            <div><h3>NOIRE, fashion e-commerce</h3><p>Product design, UI/UX and full-stack development over four months.</p></div>
+          </li>
+          <li>
+            <span class="when">2026</span>
+            <div><h3>VELIX, mobile banking app</h3><p>UI/UX and product design: research, flows, design system and prototype.</p></div>
+          </li>
+          <li>
+            <span class="when">Current</span>
+            <div><h3>ZICA, Guwahati</h3><p>Studying UI/UX design.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="skills-title" class="display-3">Skills</h2>
+        </header>
+        <div class="tool-groups">
+          <div>
+            <h3>Design</h3>
+            <ul class="chips"><li>User research</li><li>User flows</li><li>Wireframing</li><li>UI design</li><li>Prototyping</li><li>Design systems</li></ul>
+          </div>
+          <div>
+            <h3>Development</h3>
+            <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li><li>Accessibility</li><li>Node.js</li><li>MongoDB</li></ul>
+          </div>
+          <div>
+            <h3>Tools</h3>
+            <ul class="chips"><li>Figma</li><li>FigJam</li><li>Photoshop</li><li>Git and GitHub</li><li>Vercel</li></ul>
+          </div>
         </div>
-        <div class="contact-cta-action">
-          <p>I am open to UI/UX internship opportunities and conversations about thoughtful digital products.</p>
-          <a class="btn btn-primary" href="mailto:chiranjeevdeka@outlook.in">Start a conversation <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Let’s work together.</h2>
+        <p>Freelance project or full-time role, send me a short note about what you need and when.</p>
+        <a class="contact-mail" href="mailto:chiranjeevdeka@outlook.in">chiranjeevdeka@outlook.in</a>
+        <div class="contact-row">
+          <button class="btn btn-secondary copy-btn" type="button" data-copy="chiranjeevdeka@outlook.in"><span class="copy-label">Copy email</span></button>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/chiranjeevdekauiux/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn-secondary" href="/assets/Chiranjeev_Deka_UIUX_Resume.pdf" download>Download résumé (PDF)</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer" role="contentinfo">
+  <footer class="footer">
     <div class="footer-grid">
       <div class="footer-brand">
         <h3>Chiranjeev Deka</h3>
-        <p>UI/UX Designer crafting modern digital experiences through design, motion and interaction.</p>
+        <p>UI/UX designer and front-end developer. Designing and building web and mobile products for teams worldwide.</p>
       </div>
-
-      <nav class="footer-col" aria-label="Navigation">
-        <h4>Navigation</h4>
+      <nav class="footer-col" aria-label="Site">
+        <h4>Site</h4>
         <a href="/">Home</a>
-        <a href="/projects">Projects</a>
+        <a href="/projects">Work</a>
         <a href="/about">About</a>
       </nav>
-
-      <nav class="footer-col" aria-label="Connect">
-        <h4>Connect</h4>
-        <a href="https://www.instagram.com/chiranjeevdeka_/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="mailto:chiranjeevdeka@outlook.in">Email</a>
+      <nav class="footer-col" aria-label="Case studies">
+        <h4>Case studies</h4>
+        <a href="/noire.html">NOIRE</a>
+        <a href="/velix.html">VELIX</a>
       </nav>
-
-      <nav class="footer-col" aria-label="Showcase">
-        <h4>Showcase</h4>
-        <a href="https://github.com/Charliee-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <nav class="footer-col" aria-label="Elsewhere">
+        <h4>Elsewhere</h4>
+        <a href="mailto:chiranjeevdeka@outlook.in">Email</a>
         <a href="https://www.linkedin.com/in/chiranjeevdekauiux/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Charliee-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.instagram.com/chiranjeevdeka_/" target="_blank" rel="noopener noreferrer">Instagram</a>
       </nav>
     </div>
-
     <div class="footer-bottom">
-      <span id="copyright"></span>
-      <span>Designed and Built by Chiranjeev Deka</span>
+      <span id="copyright">© Chiranjeev Deka</span>
+      <span>Designed and built by Chiranjeev Deka</span>
     </div>
   </footer>
 
-  <script src="/js/minimal.js"></script>
+  <script src="/js/main.js"></script>
 </body>
 </html>
