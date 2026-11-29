@@ -8,7 +8,7 @@ A public personal portfolio for a UI/UX designer and front-end developer. Its au
 
 - The site is informational and public; it does not need visitor accounts or private data.
 - Contact is handled through a mail link; there is no server-side contact form.
-- Existing copy, image assets, visual identity and page structure are the approved direction and should be preserved.
+- The 2026-11-29 redesign is the current approved direction: a design-canvas look (cool grey canvas, selection-blue accent, a "selected" hero headline) aimed at international clients and hiring teams.
 - Cloudflare account access is needed to make host-level redirect and security-header changes.
 
 ## Roles and journeys
@@ -44,7 +44,7 @@ No visitor data is submitted to a site backend. A mail link opens the visitor's 
 
 ## Design and Figma
 
-No Figma edit is in scope for this maintenance audit. Preserve the existing layout, typography, colours, spacing, imagery and motion. Use the live site and source as the existing design reference; only change visual code if an identified accessibility/usability defect requires it.
+The site was redesigned on 2026-11-29. Tokens and components live in `css/site.css`; keep new work consistent with them. Motion is limited to the hero's one load animation and responses to user actions.
 
 ## Architecture
 

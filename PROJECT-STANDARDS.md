@@ -2,7 +2,7 @@
 
 | Module | Status | Reason |
 | --- | --- | --- |
-| Design preservation | REQUIRED | Existing approved portfolio identity and layout must remain intact. |
+| Design consistency | REQUIRED | Follow the tokens and components in `css/site.css` (redesign of 2026-11-29). |
 | Semantic HTML and responsive layout | REQUIRED | Public pages must work across device sizes and assistive technologies. |
 | Accessibility | REQUIRED | Maintain landmarks, labels, keyboard behavior, contrast, useful alt text and reduced-motion support. |
 | SEO and metadata | REQUIRED | Public portfolio pages need canonical URLs, descriptions, social metadata and a valid sitemap. |
@@ -18,4 +18,4 @@
 | Performance/image optimization | REQUIRED | Keep initial content lean, correctly sized and responsive; assess image conversion with visual comparison before replacing source assets. |
 | Automated tests/build | DEFERRED | No existing build/test framework; use focused static checks and browser review without introducing dependencies solely for this static site. |
 | Deployment verification | REQUIRED | Confirm GitHub Pages completion, custom-domain HTTPS and all public routes/assets after release. |
-| Figma redesign | NOT APPLICABLE | User explicitly requested an audit without redesign or overwriting the existing design. |
+| Redesign | DONE | Site redesigned 2026-11-29 for international clients and hiring teams. |

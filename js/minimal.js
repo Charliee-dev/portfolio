@@ -266,8 +266,68 @@
     }
   };
 
+  /* ---- Hero: live size readout on the "selected" headline ---- */
+  const SpecSize = {
+    init() {
+      this.box = $(".spec");
+      this.out = $(".spec-size");
+      if (!this.box || !this.out) return;
+      const update = () => {
+        const r = this.box.getBoundingClientRect();
+        this.out.textContent = `${Math.round(r.width)} × ${Math.round(r.height)}`;
+      };
+      update();
+      if ("ResizeObserver" in window) new ResizeObserver(update).observe(this.box);
+      else window.addEventListener("resize", update);
+    }
+  };
+
+  /* ---- Copy email ---- */
+  const CopyEmail = {
+    init() {
+      $$("[data-copy]").forEach(btn => {
+        const label = $(".copy-label", btn);
+        const original = label ? label.textContent : "";
+        btn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(btn.dataset.copy);
+            btn.dataset.copied = "true";
+            if (label) label.textContent = "Copied";
+            setTimeout(() => {
+              btn.dataset.copied = "false";
+              if (label) label.textContent = original;
+            }, 2000);
+          } catch (e) {
+            window.location.href = `mailto:${btn.dataset.copy}`;
+          }
+        });
+      });
+    }
+  };
+
+  /* ---- Reading progress (case studies) ---- */
+  const Progress = {
+    init() {
+      this.bar = $(".progress-bar");
+      if (!this.bar || !$(".case-hero")) { if (this.bar) this.bar.hidden = true; return; }
+      let ticking = false;
+      const update = () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        this.bar.style.setProperty("--progress", max > 0 ? String(window.scrollY / max) : "0");
+        ticking = false;
+      };
+      window.addEventListener("scroll", () => {
+        if (!ticking) { ticking = true; requestAnimationFrame(update); }
+      }, { passive: true });
+      update();
+    }
+  };
+
   function init() {
     HomeUrl.normalize();
+    SpecSize.init();
+    CopyEmail.init();
+    Progress.init();
     document.documentElement.classList.add("js");
     Theme.init();
     Copyright.init();

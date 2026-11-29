@@ -15,44 +15,35 @@
   <meta name="description" content="NOIRE is a premium fashion e-commerce platform case study by Chiranjeev Deka combining product design, UI/UX, frontend development, backend systems and payment integration.">
   <meta name="author" content="Chiranjeev Deka">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#f5f5f7">
+  <meta name="theme-color" content="#f2f3f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1d20" media="(prefers-color-scheme: dark)">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="NOIRE — Fashion E-Commerce Case Study">
   <meta property="og:description" content="Premium fashion e-commerce platform designed and developed by Chiranjeev Deka.">
   <meta property="og:url" content="https://chiranjeevdeka.com/noire.html">
-  <meta property="og:image" content="https://chiranjeevdeka.com/assets/images/portfolio-preview.png">
-
-  <link rel="stylesheet" href="css/minimal.css">
-  <link rel="stylesheet" href="css/portfolio-theme.css">
-  <link rel="stylesheet" href="css/portfolio-utilities.css">
+  <meta property="og:image" content="https://chiranjeevdeka.com/assets/images/og-image.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/portfolio-utilities.css">
 </head>
 
 <body>
   <div class="progress-bar" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="navbar" role="banner">
+  <header class="navbar">
     <div class="nav-inner">
-      <nav class="nav-links" aria-label="Main navigation">
-        <a class="nav-mark" href="/" aria-label="Chiranjeev Deka home">CD<span aria-hidden="true">.</span></a>
-        <a href="/projects">Projects</a>
+      <a class="brand" href="/" aria-label="Chiranjeev Deka, home"><span class="brand-mark" aria-hidden="true">CD</span><span class="brand-name">Chiranjeev Deka</span></a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/projects">Work</a>
         <a href="/about">About</a>
+        <a class="nav-optional" href="/#process">Process</a>
+        <a class="nav-optional" href="/assets/Chiranjeev_Deka_UIUX_Resume.pdf">Résumé</a>
       </nav>
-
       <div class="nav-actions">
-        <div class="availability" aria-label="Availability">
-          <span class="availability-label">Available for</span>
-          <span class="availability-status">UI/UX Internships</span>
-        </div>
+        <span class="status">Available for work</span>
         <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.2A8.5 8.5 0 0 1 8.8 3.5 8.5 8.5 0 1 0 20.5 15.2Z"/></svg></button>
-        <a href="/assets/Chiranjeev_Deka_UIUX_Resume.pdf" download class="resume-btn">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-            <polyline points="7 10 12 15 17 10" />
-            <line x1="12" y1="15" x2="12" y2="3" />
-          </svg>
-          <span>Resume</span>
-        </a>
+        <a class="btn btn-primary btn-small" href="/#contact">Contact</a>
       </div>
     </div>
   </header>
@@ -70,7 +61,7 @@
     </div>
   </nav>
 
-  <main>
+  <main id="main">
     <!-- Hero -->
     <section class="case-hero reveal" id="overview">
       <div class="container">
@@ -102,7 +93,7 @@
 
       <!-- Hero Image -->
       <div class="u-mt-12 u-max-w-900 u-ml-auto u-mr-auto u-rounded-xl u-overflow-hidden u-border-subtle">
-        <img class="u-w-full u-h-auto u-block" src="assets/images/noire-homepage.png" alt="NOIRE storefront homepage featuring a menswear campaign" loading="eager">
+        <img class="u-w-full u-h-auto u-block" src="/assets/images/noire-homepage.webp" alt="NOIRE storefront homepage featuring a menswear campaign" loading="eager">
       </div>
     </section>
 
@@ -358,16 +349,16 @@
             <p>A restrained visual system designed to keep attention on the product while maintaining a premium fashion identity.</p>
 
             <div class="gallery gallery-3 gallery--landscape" data-lightbox-gallery="noire">
-              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open NOIRE homepage preview" data-lightbox="assets/images/noire-homepage.png" data-caption="Homepage — Primary Experience">
-                <img src="assets/images/noire-homepage.png" alt="NOIRE homepage" loading="lazy">
+              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open NOIRE homepage preview" data-lightbox="/assets/images/noire-homepage.webp" data-caption="Homepage — Primary Experience">
+                <img src="/assets/images/noire-homepage.webp" alt="NOIRE homepage" loading="lazy">
                 <figcaption class="gallery-caption">Homepage — Primary Experience</figcaption>
               </figure>
-              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open NOIRE product detail preview" data-lightbox="assets/images/noire-product-detail.png" data-caption="Product Detail — Discovery">
-                <img src="assets/images/noire-product-detail.png" alt="NOIRE product detail" loading="lazy">
+              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open NOIRE product detail preview" data-lightbox="/assets/images/noire-product-detail.webp" data-caption="Product Detail — Discovery">
+                <img src="/assets/images/noire-product-detail.webp" alt="NOIRE product detail" loading="lazy">
                 <figcaption class="gallery-caption">Product Detail — Discovery</figcaption>
               </figure>
-              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open NOIRE cart preview" data-lightbox="assets/images/noire-cart.png" data-caption="Cart — Purchase Flow">
-                <img src="assets/images/noire-cart.png" alt="NOIRE shopping cart" loading="lazy">
+              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open NOIRE cart preview" data-lightbox="/assets/images/noire-cart.webp" data-caption="Cart — Purchase Flow">
+                <img src="/assets/images/noire-cart.webp" alt="NOIRE shopping cart" loading="lazy">
                 <figcaption class="gallery-caption">Cart — Purchase Flow</figcaption>
               </figure>
             </div>
@@ -510,7 +501,7 @@
         </div>
       </a>
       <div class="u-text-center u-font-mono u-text-sm u-font-semibold u-text-tertiary">NOIRE / 2026</div>
-      <a href="velix.html" class="case-nav-link next">
+      <a href="/velix.html" class="case-nav-link next">
         <div>
           <span class="label">Next Project</span>
           <span class="title">VELIX</span>
@@ -520,37 +511,34 @@
     </footer>
   </main>
 
-  <!-- Site Footer -->
-  <footer class="footer" role="contentinfo">
+  <footer class="footer">
     <div class="footer-grid">
       <div class="footer-brand">
         <h3>Chiranjeev Deka</h3>
-        <p>UI/UX Designer crafting modern digital experiences through design, motion and interaction.</p>
+        <p>UI/UX designer and front-end developer. Designing and building web and mobile products for teams worldwide.</p>
       </div>
-
-      <nav class="footer-col" aria-label="Navigation">
-        <h4>Navigation</h4>
+      <nav class="footer-col" aria-label="Site">
+        <h4>Site</h4>
         <a href="/">Home</a>
-        <a href="/projects">Projects</a>
+        <a href="/projects">Work</a>
         <a href="/about">About</a>
       </nav>
-
-      <nav class="footer-col" aria-label="Connect">
-        <h4>Connect</h4>
-        <a href="https://www.instagram.com/chiranjeevdeka_/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="mailto:chiranjeevdeka@outlook.in">Email</a>
+      <nav class="footer-col" aria-label="Case studies">
+        <h4>Case studies</h4>
+        <a href="/noire.html">NOIRE</a>
+        <a href="/velix.html">VELIX</a>
       </nav>
-
-      <nav class="footer-col" aria-label="Showcase">
-        <h4>Showcase</h4>
-        <a href="https://github.com/Charliee-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <nav class="footer-col" aria-label="Elsewhere">
+        <h4>Elsewhere</h4>
+        <a href="mailto:chiranjeevdeka@outlook.in">Email</a>
         <a href="https://www.linkedin.com/in/chiranjeevdekauiux/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Charliee-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.instagram.com/chiranjeevdeka_/" target="_blank" rel="noopener noreferrer">Instagram</a>
       </nav>
     </div>
-
     <div class="footer-bottom">
-      <span id="copyright"></span>
-      <span>Designed and Built by Chiranjeev Deka</span>
+      <span id="copyright">© Chiranjeev Deka</span>
+      <span>Designed and built by Chiranjeev Deka</span>
     </div>
   </footer>
 
@@ -561,6 +549,6 @@
     <span id="lightbox-caption" class="lightbox-caption"></span>
   </div>
 
-  <script src="js/minimal.js"></script>
+  <script src="/js/minimal.js"></script>
 </body>
 </html>
