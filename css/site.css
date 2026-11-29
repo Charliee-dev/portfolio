@@ -890,6 +890,10 @@ kbd {
 .swatch--warning { background: #f59e0b; }
 .swatch--muted { background: #9ca3af; }
 
+.alert-figure { display: grid; justify-items: start; gap: 10px; margin-top: 8px; }
+.alert-figure img { width: 270px; border-radius: 14px; box-shadow: var(--shadow); }
+.alert-figure figcaption { color: var(--ink-3); font-size: 0.875rem; }
+
 .note {
   padding: 20px 24px;
   border-left: 3px solid var(--blue);
