@@ -16,8 +16,10 @@ Then visit `http://localhost:8000/`. Clean `/about` and `/projects` routes depen
 
 - `index.html`, `about/index.html`, `projects/index.html`: primary pages.
 - `noire.html`, `velix.html`: case studies.
-- `css/site.css`: the design system and all page styles; `css/portfolio-utilities.css`: small utility classes used by the case studies.
-- `js/minimal.js`: shared interactions.
+- `css/site.css`: all styles: tokens, components and page layouts.
+- `js/main.js`: theme toggle, the resizable hero headline, local time, copy email, reading progress and the screenshot lightbox. No dependencies.
+- `assets/fonts/`: Bricolage Grotesque (SIL Open Font License, see `OFL.txt`), self-hosted.
+- `.well-known/security.txt`: contact for security reports.
 - `assets/`: favicon, resume and project imagery. Pages use the compressed `.webp` screenshots; the `.png` originals are kept as source files.
 - `about.html`, `projects.html`: copies of `about/index.html` and `projects/index.html`; keep them identical.
 - `sitemap.xml`: canonical public routes.

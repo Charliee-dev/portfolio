@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; img-src 'self'; font-src 'self'; style-src 'self'; style-src-elem 'self'; style-src-attr 'none'; script-src 'self' 'sha256-Lzj/FOhJ6SY5LnOLCq6S9bO6aqmGLtaTl5YvFV21X2o='; connect-src 'self'; upgrade-insecure-requests;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; img-src 'self'; font-src 'self'; style-src 'self'; style-src-elem 'self'; style-src-attr 'none'; script-src 'self'; connect-src 'self'; upgrade-insecure-requests;">
 
   <title>VELIX — Banking App UI/UX Case Study | Chiranjeev Deka</title>
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
@@ -12,24 +12,27 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="canonical" href="https://chiranjeevdeka.com/velix.html">
 
-  <meta name="description" content="VELIX mobile banking UI/UX case study by Chiranjeev Deka featuring research, user flows, design system and high-fidelity screens.">
+  <meta name="description" content="VELIX case study: a mobile banking app designed by Chiranjeev Deka, with competitor research, core user flows, a design system of 30+ components and 18+ high-fidelity screens.">
   <meta name="author" content="Chiranjeev Deka">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#f2f3f5" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1c1d20" media="(prefers-color-scheme: dark)">
 
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="VELIX | Banking App UI/UX Case Study">
-  <meta property="og:description" content="Modern banking application case study by Chiranjeev Deka.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Chiranjeev Deka">
+  <meta property="og:title" content="VELIX — Banking App UI/UX Case Study">
+  <meta property="og:description" content="A mobile banking app that makes everyday money tasks faster and clearer.">
   <meta property="og:url" content="https://chiranjeevdeka.com/velix.html">
   <meta property="og:image" content="https://chiranjeevdeka.com/assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://chiranjeevdeka.com/assets/images/og-image.png">
+
   <link rel="stylesheet" href="/css/site.css">
-  <link rel="stylesheet" href="/css/portfolio-utilities.css">
 </head>
 
 <body>
-  <div class="progress-bar" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress-bar" aria-hidden="true"></div>
 
   <header class="navbar">
     <div class="nav-inner">
@@ -48,510 +51,176 @@
     </div>
   </header>
 
-  <main id="main">
-    <!-- Hero -->
-    <section class="case-hero reveal">
+  <main id="main" class="case">
+    <header class="case-intro">
       <div class="container">
-        <div class="case-meta">
-          <span>Product Design Case Study</span>
-          <span class="dot" aria-hidden="true"></span>
-          <span>VELIX / 2026</span>
-        </div>
+        <p class="crumbs"><a href="/projects">Work</a> <span aria-hidden="true">/</span> Mobile banking app</p>
+        <h1 class="display-1">VELIX</h1>
+        <p class="lead">A mobile banking app that makes everyday money tasks faster, clearer and easier to trust.</p>
 
-        <h1 class="display-1">VELIX.</h1>
+        <dl class="case-facts">
+          <div><dt>Role</dt><dd>UI/UX and product design</dd></div>
+          <div><dt>Timeline</dt><dd>4 weeks, 2026</dd></div>
+          <div><dt>Tools</dt><dd>Figma, FigJam, Photoshop</dd></div>
+          <div><dt>Platform</dt><dd>Android and iOS</dd></div>
+        </dl>
 
-        <p class="lead">A modern mobile banking experience designed to make everyday financial actions faster, clearer and more trustworthy.</p>
-
-        <div class="case-stats">
-          <div class="stat">
-            <div class="stat-value">18+</div>
-            <div class="stat-label">Screens</div>
-          </div>
-          <div class="stat">
-            <div class="stat-value">30+</div>
-            <div class="stat-label">Components</div>
-          </div>
-          <div class="stat">
-            <div class="stat-value">1</div>
-            <div class="stat-label">Design System</div>
-          </div>
-          <div class="stat">
-            <div class="stat-value">5</div>
-            <div class="stat-label">Core Flows</div>
-          </div>
-        </div>
+        <dl class="numbers">
+          <div><dt>Screens</dt><dd>18+</dd></div>
+          <div><dt>Components</dt><dd>30+</dd></div>
+          <div><dt>Core flows</dt><dd>5</dd></div>
+          <div><dt>Design system</dt><dd>1</dd></div>
+        </dl>
       </div>
+      <div class="case-cover case-cover--phones container">
+        <img src="/assets/images/dashboard.webp" alt="VELIX dashboard showing total balance and quick actions" width="393" height="852" fetchpriority="high">
+        <img src="/assets/images/transfer.webp" alt="VELIX transfer to beneficiary screen" width="393" height="852">
+        <img src="/assets/images/transactions.webp" alt="VELIX transaction history screen" width="393" height="852">
+      </div>
+    </header>
 
-      <!-- Hero Image -->
-      <div class="u-mt-12 u-max-w-400 u-ml-auto u-mr-auto u-rounded-xl u-overflow-hidden u-border-subtle u-shadow-lg">
-        <img class="u-w-full u-h-auto u-block" src="/assets/images/dashboard.webp" alt="VELIX mobile banking dashboard interface" loading="eager">
+    <section class="chapter" aria-labelledby="problem">
+      <div class="container chapter-grid">
+        <h2 id="problem">The problem</h2>
+        <div class="chapter-body">
+          <p>Banking apps pack in so many services that common tasks, like checking a balance or sending money, take longer than they should.</p>
+          <p>VELIX cuts the interface down to what people do most: check balances, transfer money and keep an eye on transactions.</p>
+        </div>
       </div>
     </section>
 
-    <!-- Overview -->
-    <section class="case-section reveal" id="overview" aria-labelledby="overview-title">
+    <section class="chapter" aria-labelledby="goals">
+      <div class="container chapter-grid">
+        <h2 id="goals">Goals</h2>
+        <div class="chapter-body">
+          <ul class="points">
+            <li><h3>Clarity</h3><p>Important information is visible right away.</p></li>
+            <li><h3>Speed</h3><p>Fewer steps for common money tasks.</p></li>
+            <li><h3>Trust</h3><p>Consistent feedback so every action feels reliable.</p></li>
+            <li><h3>Room to grow</h3><p>Reusable components for future features.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" aria-labelledby="research">
+      <div class="container chapter-grid">
+        <h2 id="research">Research</h2>
+        <div class="chapter-body">
+          <p>I studied five popular finance apps, looking at navigation, dashboard layouts, transaction flows and visual consistency.</p>
+          <table class="compare">
+            <thead><tr><th scope="col">App</th><th scope="col">What stood out</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Google Pay</th><td>Simple onboarding, fast QR payments</td></tr>
+              <tr><th scope="row">PhonePe</th><td>Strong UPI support, feature-heavy navigation</td></tr>
+              <tr><th scope="row">Paytm</th><td>Comprehensive, but information-heavy</td></tr>
+              <tr><th scope="row">Revolut</th><td>Premium interface, good budgeting tools</td></tr>
+              <tr><th scope="row">Monzo</th><td>Minimal, with a clear transaction history</td></tr>
+            </tbody>
+          </table>
+
+          <h3 class="chapter-sub">Who it’s for</h3>
+          <div class="audience">
+            <div><h4>People</h4><ul><li>Working professionals</li><li>College students</li><li>Small business owners</li></ul></div>
+            <div><h4>What they want</h4><ul><li>Check their balance quickly</li><li>Send money securely</li><li>Pay bills</li><li>Track spending</li><li>Manage cards</li></ul></div>
+            <div><h4>What gets in the way</h4><ul><li>Cluttered screens</li><li>Features they never use</li><li>Confusing navigation</li><li>No clear overview of their money</li></ul></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" aria-labelledby="decisions">
+      <div class="container chapter-grid">
+        <h2 id="decisions">Key decisions</h2>
+        <div class="chapter-body">
+          <ul class="points">
+            <li><h3>Balance first</h3><p>The account balance anchors the dashboard.</p></li>
+            <li><h3>Less noise</h3><p>Secondary information is kept to a minimum.</p></li>
+            <li><h3>Clear main actions</h3><p>Transfer and Scan QR get the most prominent spots.</p></li>
+            <li><h3>A readable dark theme</h3><p>Controlled contrast keeps the hierarchy easy to scan.</p></li>
+          </ul>
+          <h3 class="chapter-sub">The core journey</h3>
+          <ol class="flow">
+            <li>Log in</li>
+            <li>Dashboard</li>
+            <li>Transfer</li>
+            <li>Amount</li>
+            <li>Confirm</li>
+            <li>Success</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" aria-labelledby="system">
+      <div class="container chapter-grid">
+        <h2 id="system">Design system</h2>
+        <div class="chapter-body">
+          <p>Colours, type, buttons, inputs, cards, icons and spacing are defined once and reused across every screen. These are the core colours, taken from the final designs.</p>
+          <ul class="swatches">
+            <li><span class="swatch swatch--night"></span><strong>Night</strong><code>#010A18</code></li>
+            <li><span class="swatch swatch--surface"></span><strong>Surface</strong><code>#0E1524</code></li>
+            <li><span class="swatch swatch--raised"></span><strong>Raised</strong><code>#1A2845</code></li>
+            <li><span class="swatch swatch--muted"></span><strong>Muted text</strong><code>#4C5B76</code></li>
+            <li><span class="swatch swatch--primary"></span><strong>Primary</strong><code>#003CC0</code></li>
+            <li><span class="swatch swatch--accent"></span><strong>Accent</strong><code>#246CE4</code></li>
+          </ul>
+          <h3 class="chapter-sub">What’s in the app</h3>
+          <ul class="chips">
+            <li>Sign-up</li><li>Secure login</li><li>PIN verification</li><li>Dashboard</li><li>Money transfer</li>
+            <li>Transaction history</li><li>Card management</li><li>Notifications</li><li>Profile</li><li>Payment confirmation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" aria-labelledby="screens">
       <div class="container">
-        <div class="two-col">
-          <div class="section-sidebar">
-            <div class="section-number">01</div>
-            <h3>Overview</h3>
+        <div class="chapter-grid">
+          <h2 id="screens">Final screens</h2>
+          <div class="chapter-body">
+            <p>With the system in place, I refined each screen for clarity, consistency and accessibility. Select a screen to see it larger.</p>
           </div>
-          <div class="section-content">
-            <h2 id="overview-title" class="display-3">Designing a calmer way<br>to manage money.</h2>
-            <p>VELIX focuses on the everyday banking actions people need most, while reducing the visual and cognitive friction found in feature-heavy financial apps.</p>
+        </div>
+        <div class="shots shots--phones">
+          <button class="shot" type="button" data-lightbox="/assets/images/dashboard.webp" data-caption="Dashboard"><img src="/assets/images/dashboard.webp" alt="VELIX dashboard" width="393" height="852" loading="lazy"><span>Dashboard</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/transfer.webp" data-caption="Transfer money"><img src="/assets/images/transfer.webp" alt="VELIX transfer money screen" width="393" height="852" loading="lazy"><span>Transfer money</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/transactions.webp" data-caption="Transactions"><img src="/assets/images/transactions.webp" alt="VELIX transactions screen" width="393" height="852" loading="lazy"><span>Transactions</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/cards.webp" data-caption="Cards"><img src="/assets/images/cards.webp" alt="VELIX cards screen" width="393" height="852" loading="lazy"><span>Cards</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/profile.webp" data-caption="Profile"><img src="/assets/images/profile.webp" alt="VELIX profile screen" width="393" height="852" loading="lazy"><span>Profile</span></button>
+          <button class="shot" type="button" data-lightbox="/assets/images/payment-success.webp" data-caption="Payment successful"><img src="/assets/images/payment-success.webp" alt="VELIX payment successful screen" width="393" height="865" loading="lazy"><span>Payment successful</span></button>
+        </div>
+      </div>
+    </section>
 
-            <div class="grid grid-4 u-mt-10 u-gap-4">
-              <div class="card u-p-5 u-text-center">
-                <div class="u-font-mono u-text-2xl u-font-bold u-text-accent u-mb-2">Role</div>
-                <p class="u-text-secondary u-text-sm">UI/UX Designer · Product Designer</p>
-              </div>
-              <div class="card u-p-5 u-text-center">
-                <div class="u-font-mono u-text-2xl u-font-bold u-text-accent u-mb-2">Duration</div>
-                <p class="u-text-secondary u-text-sm">4 Weeks</p>
-              </div>
-              <div class="card u-p-5 u-text-center">
-                <div class="u-font-mono u-text-2xl u-font-bold u-text-accent u-mb-2">Tools</div>
-                <p class="u-text-secondary u-text-sm">Figma · FigJam · Photoshop</p>
-              </div>
-              <div class="card u-p-5 u-text-center">
-                <div class="u-font-mono u-text-2xl u-font-bold u-text-accent u-mb-2">Platform</div>
-                <p class="u-text-secondary u-text-sm">Android & iOS</p>
-              </div>
-            </div>
+    <section class="chapter" aria-labelledby="result">
+      <div class="container chapter-grid">
+        <h2 id="result">Result</h2>
+        <div class="chapter-body">
+          <ul class="points">
+            <li><h3>A complete journey</h3><p>From sign-in through to a confirmed payment.</p></li>
+            <li><h3>A reusable system</h3><p>Components and styles that scale to new features.</p></li>
+            <li><h3>18+ screens</h3><p>One consistent mobile experience.</p></li>
+            <li><h3>A working prototype</h3><p>Key screens linked into a realistic flow in Figma.</p></li>
+          </ul>
+          <blockquote class="note">
+            <p><strong>What I’d do next.</strong> Run usability tests with real users, refine onboarding, and add budgeting and spending insights.</p>
+          </blockquote>
+          <div class="chapter-actions">
+            <a class="btn btn-primary" href="https://www.figma.com/design/RUbV7QR14EIUo0KyuSrz0a/VELIX-Banking-App?node-id=0-1&amp;t=E9kWwuvUDdPuyXvy-1" target="_blank" rel="noopener noreferrer">Open the Figma prototype</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Snapshot -->
-    <section class="case-section reveal u-bg-soft" aria-labelledby="snapshot-title">
-      <div class="container u-max-w-720 u-text-center">
-        <div class="section-header">
-          <span class="section-label">Snapshot</span>
-          <h2 id="snapshot-title" class="display-3">By the numbers</h2>
-        </div>
-
-        <div class="grid grid-4 u-gap-4">
-          <div class="card u-p-6">
-            <div class="stat-value u-text-accent">18+</div>
-            <div class="stat-label">Designed Screens</div>
-          </div>
-          <div class="card u-p-6">
-            <div class="stat-value u-text-accent">30+</div>
-            <div class="stat-label">Reusable Components</div>
-          </div>
-          <div class="card u-p-6">
-            <div class="stat-value u-text-accent">1</div>
-            <div class="stat-label">Design System</div>
-          </div>
-          <div class="card u-p-6">
-            <div class="stat-value u-text-accent">5</div>
-            <div class="stat-label">Core User Flows</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Problem -->
-    <section class="case-section reveal" id="problem" aria-labelledby="problem-title">
+    <nav class="next-case" aria-label="Next case study">
       <div class="container">
-        <div class="two-col">
-          <div class="section-sidebar">
-            <div class="section-number">02</div>
-            <h3>Problem</h3>
-          </div>
-          <div class="section-content">
-            <h2 id="problem-title" class="display-3">Banking shouldn't feel<br>like navigating a<br><em>control panel.</em></h2>
-            <p>Many banking applications contain numerous financial services that overwhelm users and make common actions slower than necessary.</p>
-            <p>VELIX was designed to reduce interface complexity and prioritize essential tasks such as checking balances, transferring money and managing transactions.</p>
-          </div>
-        </div>
+        <a href="/noire.html">
+          <span class="next-label">Next case study</span>
+          <span class="next-title">NOIRE, fashion e-commerce</span>
+        </a>
       </div>
-    </section>
-
-    <!-- Goals -->
-    <section class="case-section reveal" aria-labelledby="goals-title">
-      <div class="container">
-        <div class="two-col">
-          <div class="section-sidebar">
-            <div class="section-number">03</div>
-            <h3>Goals</h3>
-          </div>
-          <div class="section-content">
-            <h2 id="goals-title" class="display-3">What VELIX<br>needed to <em>achieve.</em></h2>
-
-            <div class="feature-list">
-              <div class="feature-item">
-                <div class="num">01</div>
-                <h4>Clarity</h4>
-                <p>Make important information immediately visible.</p>
-              </div>
-              <div class="feature-item">
-                <div class="num">02</div>
-                <h4>Speed</h4>
-                <p>Reduce steps for common financial actions.</p>
-              </div>
-              <div class="feature-item">
-                <div class="num">03</div>
-                <h4>Trust</h4>
-                <p>Use consistent feedback to make actions feel reliable.</p>
-              </div>
-              <div class="feature-item">
-                <div class="num">04</div>
-                <h4>Scalability</h4>
-                <p>Build reusable components for future growth.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Core Features -->
-    <section class="case-section reveal u-bg-soft" aria-labelledby="features-title">
-      <div class="container u-max-w-720 u-text-center">
-        <div class="section-header">
-          <span class="section-label">Core features</span>
-          <h2 id="features-title" class="display-3">Essential banking actions</h2>
-        </div>
-
-        <div class="feature-list">
-          <div class="feature-item u-text-center"><div class="num">01</div><h4>User Authentication</h4></div>
-          <div class="feature-item u-text-center"><div class="num">02</div><h4>Secure Login</h4></div>
-          <div class="feature-item u-text-center"><div class="num">03</div><h4>PIN Verification</h4></div>
-          <div class="feature-item u-text-center"><div class="num">04</div><h4>Dashboard</h4></div>
-          <div class="feature-item u-text-center"><div class="num">05</div><h4>Money Transfer</h4></div>
-          <div class="feature-item u-text-center"><div class="num">06</div><h4>Transaction History</h4></div>
-          <div class="feature-item u-text-center"><div class="num">07</div><h4>Card Management</h4></div>
-          <div class="feature-item u-text-center"><div class="num">08</div><h4>Notifications</h4></div>
-          <div class="feature-item u-text-center"><div class="num">09</div><h4>Profile Management</h4></div>
-          <div class="feature-item u-text-center"><div class="num">10</div><h4>Payment Confirmation</h4></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Competitive Analysis -->
-    <section class="case-section reveal" aria-labelledby="competitive-title">
-      <div class="container">
-        <div class="two-col">
-          <div class="section-sidebar">
-            <div class="section-number">04</div>
-            <h3>Competitive Landscape</h3>
-          </div>
-          <div class="section-content">
-            <h2 id="competitive-title" class="display-3">Learning from familiar<br>financial products.</h2>
-            <p>I analyzed Google Pay, PhonePe, Paytm, Revolut and Monzo with a focus on navigation patterns, dashboard layouts, transaction workflows and visual consistency.</p>
-
-            <div class="grid grid-3 u-mt-8 u-gap-4">
-              <div class="card u-p-5">
-                <h4 class="u-mb-2">Google Pay</h4>
-                <p class="u-text-secondary u-text-sm">Simple onboarding · Fast QR payments</p>
-              </div>
-              <div class="card u-p-5">
-                <h4 class="u-mb-2">PhonePe</h4>
-                <p class="u-text-secondary u-text-sm">Strong UPI · Feature-rich navigation</p>
-              </div>
-              <div class="card u-p-5">
-                <h4 class="u-mb-2">Paytm</h4>
-                <p class="u-text-secondary u-text-sm">Comprehensive · Information-heavy</p>
-              </div>
-              <div class="card u-p-5">
-                <h4 class="u-mb-2">Revolut</h4>
-                <p class="u-text-secondary u-text-sm">Premium UI · Budgeting</p>
-              </div>
-              <div class="card u-p-5">
-                <h4 class="u-mb-2">Monzo</h4>
-                <p class="u-text-secondary u-text-sm">Minimal · Clear history</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Design Decisions -->
-    <section class="case-section reveal" aria-labelledby="decisions-title">
-      <div class="container">
-        <div class="two-col">
-          <div class="section-sidebar">
-            <div class="section-number">05</div>
-            <h3>Design Decisions</h3>
-          </div>
-          <div class="section-content">
-            <h2 id="decisions-title" class="display-3">Key decisions<br>that shaped VELIX.</h2>
-
-            <div class="feature-list">
-              <div class="feature-item">
-                <div class="num">01</div>
-                <h4>Balance First</h4>
-                <p>Account balance became the primary dashboard anchor.</p>
-              </div>
-              <div class="feature-item">
-                <div class="num">02</div>
-                <h4>Less Noise</h4>
-                <p>Secondary information was reduced to minimum.</p>
-              </div>
-              <div class="feature-item">
-                <div class="num">03</div>
-                <h4>Primary Actions</h4>
-                <p>Transfer and Scan QR receive clear priority.</p>
-              </div>
-              <div class="feature-item">
-                <div class="num">04</div>
-                <h4>Readable Dark UI</h4>
-                <p>A controlled dark theme supports hierarchy.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Users -->
-    <section class="case-section reveal u-bg-soft" aria-labelledby="users-title">
-      <div class="container u-max-w-720 u-text-center">
-        <div class="section-header">
-          <span class="section-label">Target users</span>
-          <h2 id="users-title" class="display-3">Who VELIX is for</h2>
-        </div>
-
-        <div class="grid grid-3 u-gap-4 u-text-left">
-          <div class="card u-p-5">
-            <h4 class="u-mb-3 u-text-accent">Primary Users</h4>
-            <ul class="u-list-none u-p-0 u-text-secondary u-text-sm u-leading-2">
-              <li>Working professionals</li>
-              <li>College students</li>
-              <li>Small business owners</li>
-            </ul>
-          </div>
-          <div class="card u-p-5">
-            <h4 class="u-mb-3 u-text-accent">User Goals</h4>
-            <ul class="u-list-none u-p-0 u-text-secondary u-text-sm u-leading-2">
-              <li>Check balance quickly</li>
-              <li>Transfer money securely</li>
-              <li>Pay bills efficiently</li>
-              <li>Monitor transactions</li>
-              <li>Manage cards</li>
-            </ul>
-          </div>
-          <div class="card u-p-5">
-            <h4 class="u-mb-3 u-text-accent">Pain Points</h4>
-            <ul class="u-list-none u-p-0 u-text-secondary u-text-sm u-leading-2">
-              <li>Cluttered interfaces</li>
-              <li>Unnecessary features</li>
-              <li>Complex navigation</li>
-              <li>Unclear financial overview</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- User Flow -->
-    <section class="case-section reveal" aria-labelledby="flow-title">
-      <div class="container">
-        <div class="two-col">
-          <div class="section-sidebar">
-            <div class="section-number">06</div>
-            <h3>User Flow</h3>
-          </div>
-          <div class="section-content">
-            <h2 id="flow-title" class="display-3">Core banking<br><em>journey.</em></h2>
-
-            <div class="u-flex u-items-center u-justify-center u-gap-3 u-flex-wrap u-mt-8 u-p-6 u-bg-surface u-border-subtle u-rounded-xl">
-              <div class="u-flex u-flex-col u-items-center u-gap-1">
-                <span class="u-font-mono u-text-lg u-font-bold u-text-accent">01</span>
-                <span class="u-text-sm u-font-medium u-text-secondary">Login</span>
-              </div>
-              <svg class="u-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--line)" stroke-width="2"><polyline points="5 12 12 19 19 12"/></svg>
-              <div class="u-flex u-flex-col u-items-center u-gap-1">
-                <span class="u-font-mono u-text-lg u-font-bold u-text-tertiary">02</span>
-                <span class="u-text-sm u-font-medium u-text-secondary">Dashboard</span>
-              </div>
-              <svg class="u-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--line)" stroke-width="2"><polyline points="5 12 12 19 19 12"/></svg>
-              <div class="u-flex u-flex-col u-items-center u-gap-1">
-                <span class="u-font-mono u-text-lg u-font-bold u-text-tertiary">03</span>
-                <span class="u-text-sm u-font-medium u-text-secondary">Transfer</span>
-              </div>
-              <svg class="u-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--line)" stroke-width="2"><polyline points="5 12 12 19 19 12"/></svg>
-              <div class="u-flex u-flex-col u-items-center u-gap-1">
-                <span class="u-font-mono u-text-lg u-font-bold u-text-tertiary">04</span>
-                <span class="u-text-sm u-font-medium u-text-secondary">Amount</span>
-              </div>
-              <svg class="u-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--line)" stroke-width="2"><polyline points="5 12 12 19 19 12"/></svg>
-              <div class="u-flex u-flex-col u-items-center u-gap-1">
-                <span class="u-font-mono u-text-lg u-font-bold u-text-tertiary">05</span>
-                <span class="u-text-sm u-font-medium u-text-secondary">Confirm</span>
-              </div>
-              <svg class="u-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--line)" stroke-width="2"><polyline points="5 12 12 19 19 12"/></svg>
-              <div class="u-flex u-flex-col u-items-center u-gap-1">
-                <span class="u-font-mono u-text-lg u-font-bold u-text-success">06</span>
-                <span class="u-text-sm u-font-medium u-text-success">Success</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Design System -->
-    <section class="case-section reveal" aria-labelledby="system-title">
-      <div class="container">
-        <div class="two-col">
-          <div class="section-sidebar">
-            <div class="section-number">07</div>
-            <h3>Design System</h3>
-          </div>
-          <div class="section-content">
-            <h2 id="system-title" class="display-3">A visual language<br>built to <em>scale.</em></h2>
-            <p>The VELIX system defines colors, typography, buttons, inputs, cards, icons, spacing and reusable UI components.</p>
-
-            <div class="card u-p-8 u-mt-8">
-              <div class="u-flex u-gap-3 u-mb-8">
-                <div class="u-w-48 u-h-48 u-rounded-md u-bg-accent"></div>
-                <div class="u-w-48 u-h-48 u-rounded-md u-bg-surface u-border-subtle"></div>
-                <div class="u-w-48 u-h-48 u-rounded-md u-bg-soft u-border-subtle"></div>
-                <div class="u-w-48 u-h-48 u-rounded-md u-bg-success"></div>
-                <div class="u-w-48 u-h-48 u-rounded-md u-bg-red"></div>
-              </div>
-              <div class="u-font-display u-text-3xl u-font-bold u-tracking-tight u-mb-2">Aa</div>
-              <div class="u-text-xs u-font-semibold u-tracking-wide u-uppercase u-text-tertiary u-mb-6">Bold / Regular / Medium</div>
-              <button class="btn btn-primary u-w-auto">Primary Action</button>
-              <div class="u-mt-4 u-p-3-4 u-bg-base u-border-subtle u-rounded-md u-text-sm u-text-tertiary u-inline-block">Transaction amount</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Final UI -->
-    <section class="case-section reveal" aria-labelledby="final-ui-title">
-      <div class="container">
-        <div class="two-col">
-          <div class="section-sidebar">
-            <div class="section-number">08</div>
-            <h3>Final UI</h3>
-          </div>
-          <div class="section-content">
-            <h2 id="final-ui-title" class="display-3">High-fidelity screens<br>for the complete<br>banking experience.</h2>
-            <p>With the design system in place, I refined the final interfaces with a focus on clarity, consistency, accessibility and efficient financial management.</p>
-
-            <div class="gallery gallery-3 gallery--portrait u-mt-8" data-lightbox-gallery="velix">
-              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open VELIX dashboard preview" data-lightbox="/assets/images/dashboard.webp" data-caption="01 — Dashboard">
-                <img src="/assets/images/dashboard.webp" alt="VELIX Dashboard" loading="lazy">
-                <figcaption class="gallery-caption">01 — Dashboard</figcaption>
-              </figure>
-              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open VELIX transfer preview" data-lightbox="/assets/images/transfer.webp" data-caption="02 — Transfer Money">
-                <img src="/assets/images/transfer.webp" alt="VELIX Transfer" loading="lazy">
-                <figcaption class="gallery-caption">02 — Transfer Money</figcaption>
-              </figure>
-              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open VELIX transactions preview" data-lightbox="/assets/images/transactions.webp" data-caption="03 — Transactions">
-                <img src="/assets/images/transactions.webp" alt="VELIX Transactions" loading="lazy">
-                <figcaption class="gallery-caption">03 — Transactions</figcaption>
-              </figure>
-              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open VELIX cards preview" data-lightbox="/assets/images/cards.webp" data-caption="04 — Cards">
-                <img src="/assets/images/cards.webp" alt="VELIX Cards" loading="lazy">
-                <figcaption class="gallery-caption">04 — Cards</figcaption>
-              </figure>
-              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open VELIX profile preview" data-lightbox="/assets/images/profile.webp" data-caption="05 — Profile">
-                <img src="/assets/images/profile.webp" alt="VELIX Profile" loading="lazy">
-                <figcaption class="gallery-caption">05 — Profile</figcaption>
-              </figure>
-              <figure class="gallery-item" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open VELIX payment confirmation preview" data-lightbox="/assets/images/payment-success.webp" data-caption="06 — Payment Successful">
-                <img src="/assets/images/payment-success.webp" alt="VELIX Payment Success" loading="lazy">
-                <figcaption class="gallery-caption">06 — Payment Successful</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Prototype -->
-    <section class="case-section reveal u-bg-soft" aria-labelledby="proto-title">
-      <div class="container u-max-w-720 u-text-center">
-        <div class="section-header">
-          <span class="section-label">Prototype</span>
-          <h2 id="proto-title" class="display-3">Experience the<br>product flow.</h2>
-        </div>
-        <p class="body-lg u-max-w-520 u-section-margin">The interactive prototype simulates authentication, dashboard navigation, money transfers and profile management.</p>
-        <a class="btn btn-primary" href="https://www.figma.com/design/RUbV7QR14EIUo0KyuSrz0a/VELIX-Banking-App?node-id=0-1&t=E9kWwuvUDdPuyXvy-1" target="_blank" rel="noopener noreferrer">Open Figma Prototype <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-      </div>
-    </section>
-
-    <!-- Outcome -->
-    <section class="case-section reveal" aria-labelledby="outcome-title">
-      <div class="container">
-        <div class="two-col">
-          <div class="section-sidebar">
-            <div class="section-number">09</div>
-            <h3>Outcome</h3>
-          </div>
-          <div class="section-content">
-            <h2 id="outcome-title" class="display-3">Results</h2>
-
-            <div class="feature-list">
-              <div class="feature-item">
-                <div class="num">01</div>
-                <h4>Complete Workflow</h4>
-                <p>Designed the banking journey from authentication to payment.</p>
-              </div>
-              <div class="feature-item">
-                <div class="num">02</div>
-                <h4>Reusable System</h4>
-                <p>Created a scalable component and visual system.</p>
-              </div>
-              <div class="feature-item">
-                <div class="num">03</div>
-                <h4>18+ Screens</h4>
-                <p>Translated product structure into a cohesive mobile experience.</p>
-              </div>
-              <div class="feature-item">
-                <div class="num">04</div>
-                <h4>Prototype</h4>
-                <p>Connected key screens into a realistic product flow.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Reflection -->
-    <section class="case-section reveal" aria-labelledby="reflection-title">
-      <div class="container">
-        <div class="two-col">
-          <div class="section-sidebar">
-            <div class="section-number">10</div>
-            <h3>Reflection</h3>
-          </div>
-          <div class="section-content">
-            <h2 id="reflection-title" class="display-3">What I learned.</h2>
-            <p>Designing VELIX strengthened my understanding of user-centered design, information hierarchy, design systems and financial product workflows.</p>
-            <p class="u-mt-5">If I continue improving this project, I would conduct usability testing with real users, refine onboarding and expand budgeting and analytics features.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer Nav -->
-    <footer class="case-footer-nav" role="navigation" aria-label="Project navigation">
-      <a href="/projects" class="case-nav-link prev">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-        <div>
-          <span class="label">Previous</span>
-          <span class="title">Projects</span>
-        </div>
-      </a>
-      <div class="u-text-center u-font-mono u-text-sm u-font-semibold u-text-tertiary">VELIX / 2026</div>
-      <a href="/noire.html" class="case-nav-link next">
-        <div>
-          <span class="label">Next Project</span>
-          <span class="title">NOIRE</span>
-        </div>
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </a>
-    </footer>
+    </nav>
   </main>
 
   <footer class="footer">
@@ -585,13 +254,12 @@
     </div>
   </footer>
 
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
-    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close">×</button>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">×</button>
     <img id="lightbox-img" alt="">
-    <span id="lightbox-caption" class="lightbox-caption"></span>
+    <p id="lightbox-caption" class="lightbox-caption"></p>
   </div>
 
-  <script src="/js/minimal.js"></script>
+  <script src="/js/main.js"></script>
 </body>
 </html>

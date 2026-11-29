@@ -23,7 +23,7 @@ A public personal portfolio for a UI/UX designer and front-end developer. Its au
 - `/about`: profile and contact.
 - `/noire.html`, `/velix.html`: case studies.
 - Unknown path: branded 404 page.
-- Shared interactions: theme toggle, navigation, case-study tabs/gallery/lightbox and restrained scroll reveals; reduced-motion preferences should be respected.
+- Shared interactions: theme toggle, resizable hero headline, live local time, copy email, case-study reading progress and screenshot lightbox; reduced-motion preferences are respected.
 
 ## Features included / excluded
 
