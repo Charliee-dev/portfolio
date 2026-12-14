@@ -1,36 +1,57 @@
 # Chiranjeev Deka — Portfolio
 
-Static portfolio website built with semantic HTML, CSS and vanilla JavaScript. It is hosted on GitHub Pages behind Cloudflare and uses the custom domain `chiranjeevdeka.com`.
+Personal portfolio of Chiranjeev Deka, UI/UX designer. A static website: plain HTML, CSS and JavaScript, no build step and no frameworks.
 
-## Local preview
+## Pages
 
-The site has no build step, package manager or runtime dependency. From the project root, start any static file server and open its local URL. For example, with Python installed:
+| File | Page |
+|------|------|
+| `index.html` | Home: intro, tools, projects |
+| `projects.html` | All projects |
+| `velix.html` | Velix banking app case study |
 
-```powershell
-python -m http.server 8000
+## Folder structure
+
+```
+css/
+  tokens.css   design tokens: colours, font, radius (edit these to re-theme the site)
+  base.css     shared by every page: reset, header, footer, buttons, animations
+  home.css     index.html + projects.html
+  velix.css    velix.html
+js/
+  intro.js     decides whether to show the "Welcome" intro (index.html only)
+  main.js      scroll reveal + "Back to top" (every page)
+assets/        images (WebP), icons (SVG), favicon
 ```
 
-Then visit `http://localhost:8000/`. Clean `/about` and `/projects` routes depend on the production host's routing behavior; on a basic local static server, use `/about/` and `/projects/`.
+## Run it locally
 
-## Project structure
+Any static server works, for example:
 
-- `index.html`, `about/index.html`, `projects/index.html`: primary pages.
-- `noire.html`, `velix.html`: case studies.
-- `css/site.css`: all styles: tokens, components and page layouts.
-- `js/main.js`: theme toggle, the resizable hero headline, local time, copy email, reading progress and the screenshot lightbox. No dependencies.
-- `assets/fonts/`: Bricolage Grotesque (SIL Open Font License, see `OFL.txt`), self-hosted.
-- `.well-known/security.txt`: contact for security reports.
-- `assets/`: favicon, resume and project imagery. Pages use the compressed `.webp` screenshots; the `.png` originals are kept as source files.
-- `about.html`, `projects.html`: copies of `about/index.html` and `projects/index.html`; keep them identical.
-- `sitemap.xml`: canonical public routes.
-- `CNAME`: GitHub Pages custom domain.
+```
+npx http-server -p 5173
+```
 
-## Checks
+Then open http://localhost:5173.
 
-No build, lint, test, or dependency audit command is configured because this project has no package manifest or installed application dependencies. Before release, validate local links and page assets, parse `sitemap.xml`, inspect changed pages at mobile and desktop widths, and verify the published URLs and hosting headers.
+## How sizing works
 
-## Deployment
+The designs are 1920px wide in Figma. `--u` in `base.css` equals one Figma pixel at the
+current window width, so `calc(50 * var(--u))` is 50px on a 1920px screen and scales down.
+`max(28px, …)` keeps text readable on small screens. Below 1100px and 760px, grids
+switch to two columns and one column.
 
-The repository is published with GitHub Pages on the `main` branch and Cloudflare proxies the custom domain. Publish tracked source changes through the repository's configured GitHub workflow/account. Confirm the deployment completes, then check `/`, `/about`, `/projects`, both case studies, `/404.html`, `/sitemap.xml`, `/robots.txt`, and the favicon/resume asset URLs over HTTPS.
+## Adding a project
 
-Cloudflare-managed production settings are documented in `HOSTING-SECURITY.md`. Do not place credentials or secrets in this static repository.
+1. Add a cover image to `assets/` (WebP, 16:9).
+2. Copy a `<a class="project-card">` block in `index.html` and `projects.html`.
+3. For a case study, copy `velix.html` and replace the content.
+
+## Deploying
+
+Upload the whole folder to any static host (GitHub Pages, Netlify, Vercel). No build needed.
+
+## Before going live
+
+- `404.html` is served by most static hosts (GitHub Pages, Netlify) for unknown URLs. It uses root paths (`/css/...`), so host the site at a domain root.
+- Social previews need full URLs: once you have a domain, change each page's `og:image` to `https://your-domain/assets/velix-cover.webp`.

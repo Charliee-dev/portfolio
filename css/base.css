@@ -1,0 +1,218 @@
+/*
+ * base.css — shared by every page: reset, layout helpers, header, footer, animations.
+ * Load order: tokens.css → base.css → page css (home.css / velix.css).
+ *
+ * Sizing: designs are 1920px wide in Figma. --u is "1 Figma pixel" at the current
+ * window width, so calc(50 * var(--u)) = 50px on a 1920px screen and scales down.
+ * max(Npx, …) sets a floor so text never gets too small on laptops and phones.
+ */
+
+/* ---------- Reset ---------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.55;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+ul { list-style: none; }
+button { font: inherit; color: inherit; }
+
+:root {
+  color-scheme: dark;
+  --u: calc(100vw / 1920);
+  --pad: max(20px, calc(124 * var(--u)));
+}
+
+/* ---------- Helpers ---------- */
+.wrap { padding-inline: var(--pad); }
+.rule { height: 1px; background: var(--rule); border: 0; }
+.full-bleed { margin-inline: calc(-1 * var(--pad)); }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* Keyboard users: visible focus ring in the accent colour */
+:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 4px; border-radius: 4px; }
+
+/* "Skip to content" link, shown only when focused with the keyboard */
+.skip-link {
+  position: absolute; left: 16px; top: -60px; z-index: 100;
+  padding: 10px 18px; border-radius: var(--radius-pill);
+  background: var(--accent); color: var(--text); font-weight: 600; text-decoration: none;
+}
+.skip-link:focus { top: 16px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 26px; border: 0; border-radius: var(--radius-pill);
+  background: var(--accent); color: var(--text);
+  text-decoration: none; font-weight: 600; font-size: max(17px, calc(22 * var(--u)));
+  transition: background .25s;
+}
+.btn:hover { background: var(--color-ink-black-3); }
+.btn .arrow { font-weight: 400; }
+
+/* ---------- Header (Home + Projects) ---------- */
+.site-header {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 24px;
+  padding-top: max(28px, calc(97 * var(--u)));
+}
+.identity { color: var(--text); text-decoration: none; font-weight: 600; }
+.identity .name {
+  display: block; font-size: max(28px, calc(50 * var(--u)));
+  line-height: 1.15; letter-spacing: var(--tracking-heading);
+  margin-top: max(0px, calc(13 * var(--u)));
+}
+.identity .role { display: block; font-size: max(16px, calc(22 * var(--u))); }
+
+.nav ul { display: flex; flex-wrap: wrap; gap: 14px max(22px, calc(56 * var(--u))); margin-right: max(0px, calc(217 * var(--u))); }
+.nav a {
+  position: relative; color: var(--muted); text-decoration: none; white-space: nowrap;
+  font-weight: 600; font-size: max(16px, calc(22 * var(--u)));
+  transition: color .25s ease;
+}
+.nav a:hover, .nav a[aria-current="page"] { color: var(--text); }
+.nav a[aria-current="page"]::after {
+  content: ""; position: absolute; left: 50%; bottom: -8px;
+  width: 35px; height: 1px; background: var(--text); transform: translateX(-50%);
+}
+
+/* "Looking For Internships" with a pulsing live dot */
+.status {
+  display: flex; align-items: center; gap: 10px; font-weight: 600;
+  margin-top: max(16px, calc(39 * var(--u))); font-size: max(18px, calc(30 * var(--u)));
+}
+.status-text {
+  background: linear-gradient(100deg, var(--text) 40%, var(--accent-light) 50%, var(--text) 60%);
+  background-size: 250% 100%; background-position: 100% 0;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: shimmer 3.2s ease-in-out 1s infinite;
+}
+.status-dot {
+  position: relative; flex: none;
+  width: max(14px, calc(23 * var(--u))); aspect-ratio: 1; border-radius: 50%;
+  background: var(--accent-light); animation: breathe 1.6s ease-in-out infinite;
+}
+.status-dot::before {
+  content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: var(--accent-light); animation: ripple 1.6s cubic-bezier(.2, .6, .3, 1) infinite;
+}
+@keyframes shimmer { 0% { background-position: 100% 0; } 45%, 100% { background-position: 0 0; } }
+@keyframes breathe { 50% { transform: scale(.85); } }
+@keyframes ripple { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(2.6); opacity: 0; } }
+
+/* ---------- Section titles ---------- */
+.section-title {
+  font-weight: 600; text-align: center; line-height: 1.2;
+  font-size: max(32px, calc(50 * var(--u)));
+  letter-spacing: var(--tracking-heading);
+}
+
+/* ---------- Footer ---------- */
+.site-footer { color: var(--text); }
+.foot-cols {
+  display: grid; grid-template-columns: 1fr auto 1fr auto 1fr;
+  gap: clamp(24px, 4vw, 80px); padding-block: clamp(48px, 5.8vw, 112px);
+}
+.foot-cols .vr { width: 1px; background: var(--rule); }
+.foot-cols h2 { font-size: clamp(24px, 1.8vw, 35px); font-weight: 600; line-height: 1.2; }
+.foot-cols .foot-h { font-size: clamp(22px, 1.46vw, 28px); }
+.foot-cols p, .foot-cols li { font-size: 20px; }
+.foot-role { color: var(--muted); font-weight: 600; }
+.foot-cols .tag { margin-top: 32px; }
+.foot-status { display: flex; align-items: center; gap: 12px; margin-top: 28px; font-weight: 600; }
+.foot-status .status-dot { width: 16px; }
+.foot-links { display: grid; gap: 10px; margin-top: 18px; }
+.foot-cols a { text-decoration: none; transition: opacity .2s; }
+.foot-cols a:hover { opacity: .7; }
+.foot-text { margin-top: 14px; max-width: 292px; }
+.bottom {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding-block: 40px; font-size: 16px; font-weight: 500;
+}
+.bottom p { display: flex; align-items: center; gap: 6px; }
+.back-to-top {
+  display: flex; align-items: center; gap: 10px;
+  background: none; border: 0; font-weight: 500; font-size: 16px; cursor: pointer;
+}
+.back-to-top img { width: 24px; transform: rotate(-135deg); transition: transform .25s ease; }
+.back-to-top:hover img { transform: rotate(-135deg) translate(3px, 3px); }
+
+/* Wide screens: place the footer exactly like the Figma frame */
+@media (min-width: 1101px) {
+  .site-footer { position: relative; height: calc(540 * var(--u)); }
+  .site-footer > .rule { position: absolute; left: 0; right: 0; top: 0; margin: 0; }
+  .site-footer > .rule:nth-of-type(2) { top: calc(436 * var(--u)); }
+  .foot-cols { display: block; padding: 0; }
+  .foot-cols > div { position: absolute; }
+  .foot-cols > div:nth-child(1) { left: calc(124 * var(--u)); top: calc(137 * var(--u)); }
+  .foot-cols > div:nth-child(3) { left: calc(831 * var(--u)); top: calc(151 * var(--u)); }
+  .foot-cols > div:nth-child(5) { left: calc(1358 * var(--u)); top: calc(137 * var(--u)); }
+  .foot-cols .vr { position: absolute; top: calc(112 * var(--u)); height: calc(262 * var(--u)); }
+  .foot-cols .vr:nth-child(2) { left: calc(651 * var(--u)); }
+  .foot-cols .vr:nth-child(4) { left: calc(1251 * var(--u)); }
+  .foot-cols h2 { font-size: calc(35 * var(--u)); }
+  .foot-cols .foot-h { font-size: calc(28 * var(--u)); }
+  .foot-cols p, .foot-cols li { font-size: calc(20 * var(--u)); }
+  .foot-cols .tag { margin-top: calc(30 * var(--u)); }
+  .foot-status { margin-top: calc(33 * var(--u)); }
+  .foot-links { margin-top: calc(14 * var(--u)); gap: calc(10 * var(--u)); }
+  .foot-text { margin-top: calc(15 * var(--u)); max-width: calc(292 * var(--u)); }
+  .bottom { position: absolute; top: calc(483 * var(--u)); left: calc(71 * var(--u)); right: calc(90 * var(--u)); padding: 0; }
+}
+
+/* ---------- Scroll animations (js/main.js adds .is-visible) ----------
+   Only hidden when scripting is on, so content still shows if JS fails to load. */
+@media (scripting: enabled) {
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s cubic-bezier(.2, .7, .2, 1); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+}
+
+/* ---------- Smaller screens ---------- */
+@media (max-width: 1100px) {
+  .foot-cols { grid-template-columns: 1fr 1fr; }
+  .foot-cols .vr { display: none; }
+}
+@media (max-width: 760px) {
+  .site-header { flex-direction: column; }
+  .nav ul { margin-right: 0; }
+  .foot-cols { grid-template-columns: 1fr; }
+  .bottom { flex-direction: column; align-items: flex-start; }
+}
+
+/* ---------- Respect "reduce motion" ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .status-text, .status-dot, .status-dot::before { animation: none; }
+  .status-text { color: var(--text); background: none; }
+}
+
+/* ---------- 404 page ---------- */
+.not-found {
+  min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 16px; text-align: center;
+}
+.not-found .eyebrow { color: var(--muted); font-weight: 600; letter-spacing: .04em; }
+.not-found p { color: var(--muted); font-size: 18px; }
+.not-found .btn { margin-top: 16px; }
+
+/* ---------- Footer: social links + resume ---------- */
+.social { display: flex; gap: 14px; margin-top: 24px; }
+.social a { display: block; width: 53px; height: 53px; border-radius: 50%; transition: transform .2s ease; }
+.social a:hover { transform: translateY(-4px); opacity: 1; }
+.social img { width: 100%; height: 100%; }
+.resume-link { display: inline-block; margin-top: 20px; font-size: 18px; font-weight: 600; color: var(--accent-light); }
+.foot-cols .resume-link { text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 1101px) {
+  .social { margin-top: calc(28 * var(--u)); gap: calc(14 * var(--u)); }
+  .social a { width: max(40px, calc(53 * var(--u))); height: max(40px, calc(53 * var(--u))); }
+  .resume-link { margin-top: calc(20 * var(--u)); font-size: max(15px, calc(20 * var(--u))); }
+}
