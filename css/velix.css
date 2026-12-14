@@ -1,0 +1,88 @@
+/*
+ * velix.css — Velix case study page only (shared styles live in base.css).
+ * Spacing values are Figma "Desktop - 4" pixels at 1920px wide.
+ */
+
+/* ---------- Header: centred page title + back link ---------- */
+.case-head { position: relative; height: max(150px, calc(287 * var(--u))); }
+.head-title { position: absolute; left: 50%; transform: translateX(-50%); white-space: nowrap; top: calc(131 * var(--u)); font-weight: 600; letter-spacing: var(--tracking-heading); font-size: max(28px, calc(50 * var(--u))); }
+.back { position: absolute; left: var(--pad); top: calc(213 * var(--u)); color: var(--muted); text-decoration: none; font-weight: 600; font-size: max(16px, calc(25 * var(--u))); transition: color .2s; }
+.back:hover { color: var(--text); }
+@media (max-width: 1100px) { .head-title { left: 50%; transform: translateX(-50%); top: 40px; } .back { top: 110px; } }
+
+/* ---------- Hero ---------- */
+.hero { padding-block: max(40px, calc(43 * var(--u))) max(48px, calc(71 * var(--u))); }
+.eyebrow { font-weight: 600; font-size: max(18px, calc(30 * var(--u))); letter-spacing: .02em; }
+.hero .btn { margin-top: max(28px, calc(36 * var(--u))); }
+.hero h1 { font-weight: 600; font-size: max(64px, calc(128 * var(--u))); line-height: 1.1; letter-spacing: -0.025em; margin-top: max(6px, calc(8 * var(--u))); }
+.hero .sub { color: var(--muted); font-size: max(26px, calc(50 * var(--u))); line-height: 1.2; letter-spacing: -0.01em; margin-top: max(10px, calc(20 * var(--u))); }
+.hero .lede { color: var(--muted); font-size: max(18px, calc(25 * var(--u))); margin-top: max(14px, calc(20 * var(--u))); max-width: 1100px; }
+
+.facts { display: flex; flex-wrap: wrap; margin-top: max(48px, calc(70 * var(--u))); }
+.facts div { padding: 4px max(24px, calc(40 * var(--u))) 4px 0; margin-right: max(24px, calc(40 * var(--u))); border-right: 1px solid var(--rule); min-height: max(64px, calc(93 * var(--u))); }
+.facts dt { color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; font-size: max(15px, calc(22 * var(--u))); }
+.facts dd { font-weight: 600; font-size: max(18px, calc(25 * var(--u))); margin-top: max(4px, calc(8 * var(--u))); }
+.cover { margin-top: max(40px, calc(77 * var(--u))); border-radius: var(--radius-card); overflow: hidden; background: var(--surface); }
+
+/* ---------- Sections ---------- */
+main > section { padding-block: max(56px, calc(110 * var(--u))); }
+.lead { text-align: center; max-width: 900px; margin: max(10px, calc(14 * var(--u))) auto 0; }
+.lead-title { font-weight: 600; font-size: max(24px, calc(36 * var(--u))); line-height: 1.25; letter-spacing: -0.01em; }
+.lead p:not(.lead-title) { color: var(--muted); font-size: max(17px, calc(20 * var(--u))); margin-top: max(10px, calc(14 * var(--u))); }
+.lead p strong { color: var(--text); }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-top: 48px; list-style: none; }
+.tiles li { background: var(--surface); border-radius: var(--radius-card); padding: 26px 30px 28px; }
+.tiles b { display: block; font-size: 25px; }
+.tiles span { display: block; font-size: 20px; color: var(--text); margin-top: 4px; }
+
+.flow { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 14px; align-items: center; margin-top: 48px; color: var(--muted); font-size: 18px; }
+.flow span { color: var(--text); background: var(--surface); border-radius: var(--radius-pill); padding: 8px 18px; }
+
+.screens { display: grid; grid-template-columns: repeat(var(--cols, 5), minmax(0, calc(var(--w, 305) * var(--u)))); justify-content: center; gap: max(16px, calc(36 * var(--u))); margin-top: max(32px, calc(48 * var(--u))); }
+.screen { background: var(--surface); border-radius: var(--radius-card); overflow: hidden; transition: transform .35s cubic-bezier(.2,.7,.2,1); }
+.screen:hover { transform: translateY(-6px); }
+.screen img { width: 100%; }
+.screen figcaption { padding: 18px 22px 22px; }
+.screen h3 { font-size: clamp(18px, 1.3vw, 25px); font-weight: 600; }
+.screen p { color: var(--muted); font-size: 16px; margin-top: 2px; }
+
+.panel { margin-top: 48px; background: var(--surface); border-radius: var(--radius-card); overflow: hidden; }
+.caption { color: var(--muted); font-size: 16px; text-align: center; margin-top: 14px; }
+.down { text-align: center; font-size: 34px; color: var(--muted); margin: 48px 0; }
+
+.reflect { display: grid; grid-template-columns: repeat(2, minmax(0, calc(824 * var(--u)))); justify-content: center; gap: 24px; margin-top: 48px; }
+.reflect .tile { background: var(--surface); border-radius: var(--radius-card); padding: 30px; }
+.reflect h3 { font-size: 25px; margin-bottom: 12px; }
+.checks { list-style: none; display: grid; gap: 12px; }
+.checks li { display: flex; gap: 12px; font-size: 20px; }
+.checks li::before { content: "✓"; color: var(--accent-light); font-weight: 700; }
+.finale { text-align: center; margin-top: 64px; }
+.finale .section-title { font-size: max(44px, calc(64 * var(--u))); }
+.finale p { color: var(--muted); font-size: 20px; margin-top: 6px; }
+.finale .links { display: flex; flex-wrap: wrap; gap: 16px 28px; justify-content: center; align-items: center; padding-top: 26px; }
+.finale .links a:last-child { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 18px; }
+.finale .links a:last-child:hover { color: var(--text); }
+
+@media (max-width: 1100px) {
+  .screens { --cols: 3 !important; }
+  .reflect { grid-template-columns: 1fr; }
+}
+@media (max-width: 1100px) { .screens.wide { --cols: 2 !important; } }
+@media (max-width: 760px) {
+  .screens { --cols: 2 !important; }
+  .screens.wide { --cols: 1 !important; }
+  .facts div { border-right: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .screen { transition: none; }
+}
+
+/* ---------- Hero link row (live site / prototype / code) ---------- */
+.hero .links { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: center; margin-top: max(28px, calc(36 * var(--u))); }
+.hero .links .btn { margin-top: 0; }
+.btn.ghost { background: transparent; box-shadow: inset 0 0 0 1px var(--rule); color: var(--text); }
+.btn.ghost:hover { box-shadow: inset 0 0 0 1px var(--text); }
+.code-link { color: var(--muted); font-weight: 600; text-decoration: none; font-size: 18px; transition: color .2s; }
+.code-link:hover { color: var(--text); }
+.finale .links a.code-link { color: var(--muted); }
