@@ -120,3 +120,16 @@
   .intro { display: none; }
   .has-intro .page { animation: none; opacity: 1; }
 }
+
+/* ---------- Other projects (Projects page) ---------- */
+.projects-page .other-projects { padding-bottom: max(56px, calc(120 * var(--u))); }
+.projects-page .other-projects .project-grid { margin-top: max(32px, calc(64 * var(--u))); }
+.project-links {
+  display: flex; flex-wrap: wrap; gap: 8px 24px;
+  margin-top: max(14px, calc(18 * var(--u))); padding-inline: 4px;
+  font-weight: 500; font-size: max(14px, calc(17 * var(--u)));
+}
+.project-links a { color: var(--muted); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--rule); }
+.project-links a:hover, .project-links a:focus-visible { color: var(--text); text-decoration-color: currentColor; }
+.projects-page .projects-section:first-child .section-title { margin-top: max(40px, calc(110 * var(--u))); }
+.projects-page .projects-section:first-child .project-grid { margin-top: max(32px, calc(64 * var(--u))); }
