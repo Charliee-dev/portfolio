@@ -87,3 +87,12 @@
 ["gesturestart", "gesturechange", "gestureend"].forEach((type) =>
   document.addEventListener(type, (e) => e.preventDefault(), { passive: false })
 );
+
+// Block desktop zoom: Ctrl/Cmd + scroll wheel, trackpad pinch, and Ctrl/Cmd + (+, -, 0).
+window.addEventListener("wheel", (e) => { if (e.ctrlKey || e.metaKey) e.preventDefault(); }, { passive: false });
+window.addEventListener("keydown", (e) => {
+  if ((e.ctrlKey || e.metaKey) && ["+", "=", "-", "_", "0"].includes(e.key)) e.preventDefault();
+});
+
+// Block two-finger pinch-zoom on phones (iOS Safari and Android Chrome).
+document.addEventListener("touchmove", (e) => { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
