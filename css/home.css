@@ -131,3 +131,5 @@
 }
 .project-links a { color: var(--muted); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--rule); }
 .project-links a:hover, .project-links a:focus-visible { color: var(--text); text-decoration-color: currentColor; }
+.projects-page .projects-section:first-child .section-title { margin-top: max(40px, calc(110 * var(--u))); }
+.projects-page .projects-section:first-child .project-grid { margin-top: max(32px, calc(64 * var(--u))); }
