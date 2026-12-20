@@ -218,4 +218,4 @@ button { font: inherit; color: inherit; }
 }
 
 /* Disable double-tap zoom on touch devices. */
-html { touch-action: pan-x pan-y; }
+html, body { touch-action: pan-x pan-y; }
