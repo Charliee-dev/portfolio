@@ -82,3 +82,8 @@
     });
   });
 })();
+
+// Block pinch-zoom on iOS Safari, which ignores user-scalable=no.
+["gesturestart", "gesturechange", "gestureend"].forEach((type) =>
+  document.addEventListener(type, (e) => e.preventDefault(), { passive: false })
+);
