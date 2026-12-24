@@ -6,21 +6,24 @@ Personal portfolio of Chiranjeev Deka, UI/UX designer. A static website: plain H
 
 | File | Page |
 |------|------|
-| `index.html` | Home: intro, tools, projects |
+| `index.html` | Home: interactive Velix demo, projects, about, tools |
 | `projects.html` | All projects |
 | `velix.html` | Velix banking app case study |
+| `noire.html` | Noire menswear store case study |
+| `404.html` | Page not found |
 
 ## Folder structure
 
 ```
 css/
   tokens.css   design tokens: colours, font, radius (edit these to re-theme the site)
-  base.css     shared by every page: reset, header, footer, buttons, animations
+  base.css     shared by every page: reset, header, footer, buttons
   home.css     index.html + projects.html
-  velix.css    velix.html
+  velix.css    velix.html + noire.html
+  motion.css   page transitions and hover effects
 js/
   intro.js     decides whether to show the "Welcome" intro (index.html only)
-  main.js      scroll reveal + "Back to top" (every page)
+  main.js      home demo, section menu, image viewer, copy email, back to top
 assets/        images (WebP), icons (SVG), favicon
 ```
 
@@ -36,22 +39,19 @@ Then open http://localhost:5173.
 
 ## How sizing works
 
-The designs are 1920px wide in Figma. `--u` in `base.css` equals one Figma pixel at the
-current window width, so `calc(50 * var(--u))` is 50px on a 1920px screen and scales down.
-`max(28px, …)` keeps text readable on small screens. Below 1100px and 760px, grids
-switch to two columns and one column.
+Text and spacing scale smoothly with `clamp()`; `--pad`, `--section` and the type sizes are at
+the top of `base.css`. Content stops growing at 1672px. Layouts change at 980px (home intro),
+860px (one column, screens become a swipe row) and 760px (phone header and footer).
+
+After changing CSS or JS, update the `?v=` value in every HTML file so browsers fetch it.
 
 ## Adding a project
 
-1. Add a cover image to `assets/` (WebP, 16:9).
-2. Copy a `<a class="project-card">` block in `index.html` and `projects.html`.
+1. Add a cover image to `assets/` (WebP, 1600x900) and an 800px-wide copy named `-800.webp`.
+2. Copy an `<article class="project">` block in `index.html` and `projects.html`.
 3. For a case study, copy `velix.html` and replace the content.
 
 ## Deploying
 
-Upload the whole folder to any static host (GitHub Pages, Netlify, Vercel). No build needed.
-
-## Before going live
-
-- `404.html` is served by most static hosts (GitHub Pages, Netlify) for unknown URLs. It uses root paths (`/css/...`), so host the site at a domain root.
-- Social previews need full URLs: once you have a domain, change each page's `og:image` to `https://your-domain/assets/velix-cover.webp`.
+Pushing to `main` publishes to https://chiranjeevdeka.com through GitHub Pages. No build step.
+`404.html` uses root paths (`/css/...`), so the site must stay at a domain root.
