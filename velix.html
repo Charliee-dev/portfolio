@@ -17,81 +17,110 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="css/tokens.css?v=20261220d" />
-  <link rel="stylesheet" href="css/base.css?v=20261220d" />
-  <link rel="stylesheet" href="css/velix.css?v=20261220d" />
-  <link rel="stylesheet" href="css/motion.css?v=20261220d" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261224f" />
+  <link rel="stylesheet" href="css/base.css?v=20261224f" />
+  <link rel="stylesheet" href="css/velix.css?v=20261224f" />
+  <link rel="stylesheet" href="css/motion.css?v=20261224f" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="case-head">
-    <p class="head-title">Velix - Case Study</p>
-    <a class="back" href="/projects">← Back to projects</a>
+  <header class="wrap site-header">
+    <a class="identity" href="/">
+      <span class="name">Chiranjeev Deka</span>
+      <span class="role">UI/UX designer</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/projects" aria-current="true">Projects</a></li>
+        <li><a href="assets/Chiranjeev_Deka_UIUX_Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main id="main">
     <div class="wrap hero">
-      <p class="eyebrow">VELIX — CASE STUDY</p>
-      <h1>VELIX</h1>
-      <p class="sub">Digital Banking App</p>
-      <p class="lede">A mobile banking app that makes everyday money tasks faster, clearer and easier to trust.</p>
-      <a class="btn" href="https://www.figma.com/proto/RUbV7QR14EIUo0KyuSrz0a/VELIX-Banking-App?node-id=0-1" target="_blank" rel="noopener noreferrer">Try the prototype <span class="arrow" aria-hidden="true">↗</span></a>
+      <div class="hero-top">
+        <div>
+          <h1>Velix</h1>
+          <p class="sub">Digital Banking App</p>
+        </div>
+        <div>
+          <p class="lede">A mobile banking app that makes everyday money tasks faster, clearer and easier to trust.</p>
+          <div class="actions"><a class="btn" href="https://www.figma.com/proto/RUbV7QR14EIUo0KyuSrz0a/VELIX-Banking-App?node-id=0-1" target="_blank" rel="noopener noreferrer">Try the prototype<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+        </div>
+      </div>
 
       <dl class="facts">
         <div><dt>Role</dt><dd>UI/UX &amp; Product Design</dd></div>
         <div><dt>Platform</dt><dd>Android &amp; iOS</dd></div>
-        <div><dt>Duration</dt><dd>3 – 4 Weeks</dd></div>
+        <div><dt>Duration</dt><dd>3 to 4 weeks</dd></div>
         <div><dt>Tools</dt><dd>Figma</dd></div>
       </dl>
 
-      <img class="cover" fetchpriority="high" src="assets/velix-cover.webp" alt="Velix Home, Transfer and Transfer Successful screens" width="1600" height="900" />
+      <img class="cover" fetchpriority="high" src="assets/velix-cover.webp" srcset="assets/velix-cover-800.webp 800w, assets/velix-cover.webp 1600w" sizes="(max-width: 1920px) 87vw, 1672px" alt="Velix Home, Transfer and Transfer Successful screens" width="1600" height="900" />
     </div>
 
-    <hr class="rule" />
+    <nav class="toc" aria-label="Sections in this case study">
+      <ul class="wrap">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#inspiration">Inspiration</a></li>
+        <li><a href="#send-money">Send money</a></li>
+        <li><a href="#login-and-security">Login and security</a></li>
+        <li><a href="#everyday-money">Everyday money</a></li>
+        <li><a href="#iteration">Iteration</a></li>
+        <li><a href="#design-system">Design system</a></li>
+        <li><a href="#reflection">Reflection</a></li>
+      </ul>
+    </nav>
 
-    <section class="wrap reveal">
-      <h2 class="section-title">Overview</h2>
+    <section class="wrap" id="overview" aria-labelledby="overview-title">
+      <div class="intro-row">
+        <h2 class="section-title" id="overview-title">Overview</h2>
       <div class="lead">
         <p class="lead-title">A concept banking app built to explore money, security and trust.</p>
-        <p>Velix is a concept project I designed for my portfolio. I chose banking because it's a complex, high-stakes domain: every screen deals with someone's money, so clarity and reassurance matter at every step.</p>
+        <p>Velix is a concept project I designed for my portfolio. I chose banking because it’s a complex, high-stakes domain: every screen deals with someone’s money, so clarity and reassurance matter at every step.</p>
+      </div>
       </div>
     </section>
 
-    <hr class="rule" />
-
-    <section class="wrap reveal">
-      <h2 class="section-title">The Problem</h2>
+    <section class="wrap" id="problem" aria-labelledby="problem-title">
+      <div class="intro-row">
+        <h2 class="section-title" id="problem-title">Problem</h2>
       <div class="lead">
         <p class="lead-title">Banking apps often feel cluttered, so simple tasks take longer than they should.</p>
-        <p>Home screens try to show everything at once. Key actions like checking your balance or sending money get buried, and it isn't always clear what happens after you tap “Send”.</p>
+        <p>Home screens try to show everything at once. Key actions like checking your balance or sending money get buried, and it isn’t always clear what happens after you tap “Send”.</p>
+      </div>
       </div>
       <ul class="tiles">
         <li><b>Fast, clear transfers</b><span>Send money in a few simple steps.</span></li>
-        <li><b>Build trust</b><span>Always know what's happening with your money.</span></li>
+        <li><b>Build trust</b><span>Always know what’s happening with your money.</span></li>
         <li><b>Secure but quick login</b><span>Strong security without slowing people down.</span></li>
       </ul>
     </section>
 
-    <hr class="rule" />
-
-    <section class="wrap reveal">
-      <h2 class="section-title">Inspiration</h2>
+    <section class="wrap" id="inspiration" aria-labelledby="inspiration-title">
+      <div class="intro-row">
+        <h2 class="section-title" id="inspiration-title">Inspiration</h2>
       <div class="lead">
         <p class="lead-title">Familiar patterns, so it feels natural from the first use.</p>
-        <p>I studied existing banking and payment apps for visual and structural ideas, and kept the patterns Indian users already know: <strong>UPI / IMPS / NEFT / RTGS selection</strong> and <strong>quick-amount chips</strong>. There's nothing new to learn just to send money.</p>
+        <p>I studied existing banking and payment apps for visual and structural ideas, and kept the patterns Indian users already know: <strong>UPI / IMPS / NEFT / RTGS selection</strong> and <strong>quick-amount chips</strong>. There’s nothing new to learn just to send money.</p>
+      </div>
       </div>
     </section>
 
-    <hr class="rule" />
-
-    <section class="wrap reveal">
-      <h2 class="section-title">Send Money</h2>
+    <section class="wrap" id="send-money" aria-labelledby="send-money-title">
+      <div class="intro-row">
+        <h2 class="section-title" id="send-money-title">Send money</h2>
       <div class="lead">
         <p class="lead-title">A screen for every real scenario.</p>
         <p>Payments can take time or fail, so the transfer flow covers every outcome. Users are never left guessing.</p>
       </div>
+      </div>
       <div class="flow"><span>Enter amount</span>→<span>Review</span>→<span>Confirming</span>→<span>Success / Failed</span></div>
-      <div class="screens" style="--cols: 5; --w: 305">
+      <div class="screens" style="--cols: 5">
         <figure class="screen"><img src="assets/velix/amount.webp" alt="Transfer – enter amount screen" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>Enter amount</h3><p>Quick-amount chips and a clear transfer-type selector.</p></figcaption></figure>
         <figure class="screen"><img src="assets/velix/review.webp" alt="Review transfer screen" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>Review</h3><p>One last check before any money moves.</p></figcaption></figure>
         <figure class="screen"><img src="assets/velix/confirming.webp" alt="Confirming transfer screen" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>Confirming</h3><p>A slow network never looks like a frozen app.</p></figcaption></figure>
@@ -100,129 +129,140 @@
       </div>
     </section>
 
-    <hr class="rule" />
-
-    <section class="wrap reveal">
-      <h2 class="section-title">Login &amp; Security</h2>
+    <section class="wrap" id="login-and-security" aria-labelledby="login-and-security-title">
+      <div class="intro-row">
+        <h2 class="section-title" id="login-and-security-title">Login and security</h2>
       <div class="lead">
         <p class="lead-title">Layered security that still feels quick.</p>
         <p>Each step is familiar, and the error states are designed too, not just the happy path.</p>
       </div>
+      </div>
       <div class="flow"><span>Mobile number</span>→<span>OTP</span>→<span>Create PIN</span>→<span>Face ID</span></div>
-      <div class="screens" style="--cols: 3; --w: 343">
+      <div class="screens" style="--cols: 3">
         <figure class="screen"><img src="assets/velix/launch.webp" alt="Velix launch screen" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>Launch</h3><p>A calm, branded first impression.</p></figcaption></figure>
-        <figure class="screen"><img src="assets/velix/otp.webp" alt="OTP verification screen" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>OTP verification</h3><p>Confirms it's really you.</p></figcaption></figure>
+        <figure class="screen"><img src="assets/velix/otp.webp" alt="OTP verification screen" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>OTP verification</h3><p>Confirms it’s really you.</p></figcaption></figure>
         <figure class="screen"><img src="assets/velix/pin-incorrect.webp" alt="Enter PIN – incorrect state" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>Incorrect PIN</h3><p>Clear feedback when something goes wrong.</p></figcaption></figure>
       </div>
     </section>
 
-    <hr class="rule" />
-
-    <section class="wrap reveal">
-      <h2 class="section-title">Everyday Money</h2>
+    <section class="wrap" id="everyday-money" aria-labelledby="everyday-money-title">
+      <div class="intro-row">
+        <h2 class="section-title" id="everyday-money-title">Everyday money</h2>
       <div class="lead">
         <p class="lead-title">The essentials, at a glance.</p>
         <p>Balance and quick actions sit on top of the Home screen, the tasks people use most. Transaction history uses filters and clear status badges to find any payment fast.</p>
       </div>
-      <div class="screens" style="--cols: 2; --w: 352">
+      </div>
+      <div class="screens" style="--cols: 2">
         <figure class="screen"><img src="assets/velix/home.webp" alt="Velix home screen" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>Home</h3><p>Balance and quick actions first.</p></figcaption></figure>
         <figure class="screen"><img src="assets/velix/history.webp" alt="Transaction history screen" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>Transaction history</h3><p>Filters and status badges.</p></figcaption></figure>
       </div>
     </section>
 
-    <hr class="rule" />
-
-    <section class="wrap reveal">
-      <h2 class="section-title">Iteration</h2>
+    <section class="wrap" id="iteration" aria-labelledby="iteration-title">
+      <div class="intro-row">
+        <h2 class="section-title" id="iteration-title">Iteration</h2>
       <div class="lead">
         <p class="lead-title">From the happy path to the real world.</p>
         <p>My first version only covered the main flow. Prototyping it end-to-end showed the gaps, so in the final design I <strong>added the missing screens</strong>: error states, a loading state and the security steps.</p>
       </div>
-      <div class="panel"><img src="assets/velix/archive.webp" alt="First version of Velix: main screens only" loading="lazy" decoding="async" /></div>
-      <p class="caption">V1 — First version: main flow only</p>
-      <p class="down" aria-hidden="true">↓</p>
-      <div class="screens" style="--cols: 3; --w: 343">
+      </div>
+      <div class="panel strip"><img src="assets/velix/archive.webp" alt="First version of Velix: main screens only" width="2400" height="344" loading="lazy" decoding="async" /></div>
+      <p class="caption">First version: main flow only. Select the image to see it larger.</p>
+      <div class="screens" style="--cols: 3">
         <figure class="screen"><img src="assets/velix/confirming.webp" alt="Added: confirming state" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>Added: Loading</h3></figcaption></figure>
         <figure class="screen"><img src="assets/velix/failed.webp" alt="Added: transfer failed state" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>Added: Failed</h3></figcaption></figure>
         <figure class="screen"><img src="assets/velix/pin-incorrect.webp" alt="Added: incorrect PIN state" width="393" height="852" loading="lazy" decoding="async" /><figcaption><h3>Added: Wrong PIN</h3></figcaption></figure>
       </div>
-      <p class="caption">V2 — Final version: loading, error &amp; security states added</p>
+      <p class="caption">Final version: loading, error and security states added</p>
     </section>
 
-    <hr class="rule" />
-
-    <section class="wrap reveal">
-      <h2 class="section-title">Design System</h2>
+    <section class="wrap" id="design-system" aria-labelledby="design-system-title">
+      <div class="intro-row">
+        <h2 class="section-title" id="design-system-title">Design system</h2>
       <div class="lead">
         <p class="lead-title">One set of tokens and components across all 23 screens.</p>
         <p>Colour tokens, a type scale and reusable components (buttons, inputs, PIN boxes, chips, status badges) keep every screen consistent. The dark theme with blue accents feels premium and trustworthy, fitting a “digital private bank”.</p>
       </div>
-      <div class="panel" style="width: min(100%, calc(980 * var(--u))); margin-inline: auto"><img src="assets/velix/system.webp" alt="Velix colour tokens and type scale" loading="lazy" decoding="async" /></div>
+      </div>
+      <div class="panel fit"><img src="assets/velix/system.webp" alt="Velix colour tokens and type scale" width="980" height="1200" loading="lazy" decoding="async" /></div>
       <p class="caption">Colour tokens and type scale</p>
-      <div class="panel" style="width: min(100%, calc(1100 * var(--u))); margin-inline: auto"><img src="assets/velix/components.webp" alt="Velix component library: buttons, inputs, PIN boxes, chips, status badges, toggles and tab bar" width="1100" height="583" loading="lazy" decoding="async" /></div>
+      <div class="panel fit"><img src="assets/velix/components.webp" alt="Velix component library: buttons, inputs, PIN boxes, chips, status badges, toggles and tab bar" width="1100" height="583" loading="lazy" decoding="async" /></div>
       <p class="caption">Component library with variants and states</p>
     </section>
 
-    <hr class="rule" />
-
-    <section class="wrap reveal">
-      <h2 class="section-title">Reflection</h2>
+    <section class="wrap" id="reflection" aria-labelledby="reflection-title">
+      <div class="intro-row">
+        <h2 class="section-title" id="reflection-title">Reflection</h2>
       <div class="reflect">
-        <div class="tile">
+        <div>
           <h3>What I learned</h3>
-          <ul class="checks"><li>Prototyping complete user journeys.</li><li>Designing error and loading states.</li><li>Building reusable components.</li></ul>
+          <ul><li>Prototyping complete user journeys.</li><li>Designing error and loading states.</li><li>Building reusable components.</li></ul>
         </div>
-        <div class="tile">
-          <h3>What's next</h3>
-          <ul class="checks"><li>Run usability tests with real users.</li><li>Validate the transfer flow decisions.</li><li>Refine the design based on feedback.</li></ul>
+        <div>
+          <h3>What’s next</h3>
+          <ul><li>Run usability tests with real users.</li><li>Validate the transfer flow decisions.</li><li>Refine the design based on feedback.</li></ul>
         </div>
       </div>
-      <div class="finale">
-        <h2 class="section-title">Experience Velix</h2>
+      </div>
+    </section>
+
+    <section class="wrap finale" aria-labelledby="try-title">
+      <div class="intro-row">
+        <h2 class="section-title" id="try-title">Experience Velix</h2>
+        <div>
         <p>Explore the complete interactive prototype.</p>
-        <div class="links">
-          <a class="btn" href="https://www.figma.com/proto/RUbV7QR14EIUo0KyuSrz0a/VELIX-Banking-App?node-id=0-1" target="_blank" rel="noopener noreferrer">Try the prototype <span class="arrow" aria-hidden="true">↗</span></a>
-          <a href="/projects">← Back to projects</a>
+        <div class="actions">
+          <a class="btn" href="https://www.figma.com/proto/RUbV7QR14EIUo0KyuSrz0a/VELIX-Banking-App?node-id=0-1" target="_blank" rel="noopener noreferrer">Try the prototype<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
         </div>
       </div>
     </section>
+
+    <section class="wrap" aria-label="Next project">
+      <a class="next" href="/noire">
+        <span><span class="label">Next project</span><span class="title">Noire</span><span class="about-next">A menswear online store, designed and built.</span></span>
+        <img src="assets/noire/cover.webp" srcset="assets/noire/cover-800.webp 800w, assets/noire/cover.webp 1600w" sizes="(max-width: 860px) 87vw, (max-width: 1920px) 53vw, 1010px" alt="" width="1600" height="900" loading="lazy" decoding="async" />
+      </a>
+    </section>
   </main>
 
-  <footer class="site-footer wrap">
-    <hr class="rule full-bleed" />
-    <div class="foot-cols">
+  <footer class="site-footer" id="contact">
+    <div class="wrap contact">
       <div>
-        <h2>Chiranjeev Deka</h2>
-        <p class="foot-role">UI / UX Designer</p>
-        <p class="tag">Designing digital experiences<br />for a better tomorrow.</p>
-        <p class="foot-status"><span class="status-text">Looking For Internships</span><span class="status-dot" aria-hidden="true"></span></p>
+        <h2 class="contact-title">Let’s connect</h2>
+        <p class="contact-text">I’m looking for an internship. Feel free to reach out for collaboration or opportunities.</p>
+        <div class="email-row">
+          <a class="email" href="mailto:chiranjeevdeka@proton.me">chiranjeevdeka@proton.me</a>
+          <button class="btn copy-email" type="button" data-email="chiranjeevdeka@proton.me" hidden>Copy email</button>
+        </div>
+        <span class="visually-hidden" role="status" id="copy-status"></span>
       </div>
-      <span class="vr" aria-hidden="true"></span>
-      <div>
-        <h2 class="foot-h">Quick Links</h2>
-        <ul class="foot-links">
-          <li><a href="/">Home</a></li>
-          <li><a href="/projects">Projects</a></li>
+      <div class="contact-links">
+        <ul>
+          <li><a href="https://www.linkedin.com/in/chiranjeevdekauiux/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><img src="assets/footer/social-2.svg" alt="" width="53" height="53" loading="lazy" /></a></li>
+          <li><a href="https://www.instagram.com/chiranjeev.uiux/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)" title="Instagram"><img src="assets/footer/social-3.svg" alt="" width="53" height="53" loading="lazy" /></a></li>
+          <li><a href="https://github.com/Charliee-dev" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)" title="GitHub"><img src="assets/footer/github.svg" alt="" width="53" height="53" loading="lazy" /></a></li>
         </ul>
-      </div>
-      <span class="vr" aria-hidden="true"></span>
-      <div>
-        <h2 class="foot-h">Let’s Connect</h2>
-        <p class="foot-text">Feel free to reach out for collaboration or opportunities.</p>
-        <ul class="social">
-          <li><a href="https://www.linkedin.com/in/chiranjeevdekauiux/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><img src="assets/footer/social-2.svg" alt="" width="53" height="53" /></a></li>
-          <li><a href="mailto:chiranjeevdeka@proton.me" aria-label="Email chiranjeevdeka@proton.me"><img src="assets/footer/social-4.svg" alt="" width="53" height="53" /></a></li>
-        </ul>
-        <a class="resume-link" href="assets/Chiranjeev_Deka_UIUX_Resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a>
+        <a class="btn ghost" href="assets/Chiranjeev_Deka_UIUX_Resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a>
       </div>
     </div>
-    <hr class="rule full-bleed" />
-    <div class="bottom">
-      <p><img src="assets/footer/copyright.svg" alt="Copyright" width="24" height="24" /><span>2026 Chiranjeev Deka. All rights reserved.</span></p>
-      <button class="back-to-top" type="button">Back to top <img src="assets/footer/arrow.svg" alt="" width="24" height="24" /></button>
+    <div class="wrap">
+      <div class="bottom">
+        <p>© 2026 Chiranjeev Deka. All rights reserved.</p>
+        <nav aria-label="Footer">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/projects">Projects</a></li>
+            <li><a href="/velix">Velix</a></li>
+            <li><a href="/noire">Noire</a></li>
+          </ul>
+        </nav>
+        <button class="back-to-top" type="button">Back to top</button>
+      </div>
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261220d" defer></script>
+  <script src="js/main.js?v=20261224f" defer></script>
 </body>
 </html>
