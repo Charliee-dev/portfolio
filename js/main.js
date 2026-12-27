@@ -113,10 +113,13 @@
   }
 
   // Showreel: loads after the page, then loops while it is on screen.
+  // It starts silent, as browsers require; the sound button restarts it with music.
   // Visitors who prefer less motion or save data press Play instead.
   var reel = document.querySelector(".reel video");
   if (reel) {
     var toggle = document.querySelector(".reel-toggle");
+    var sound = document.querySelector(".reel-sound");
+    var heard = false;
     var saveData = navigator.connection && navigator.connection.saveData;
     var wanted = !reduce && !saveData;
     var visible = false;
@@ -140,8 +143,22 @@
         sync();
       }).observe(reel);
     };
+    var soundLabel = function () {
+      sound.textContent = reel.muted ? "Turn sound on" : "Turn sound off";
+    };
     label();
-    toggle.hidden = false;
+    soundLabel();
+    toggle.parentNode.hidden = false;
+    sound.addEventListener("click", function () {
+      reel.muted = !reel.muted;
+      if (!reel.muted) {
+        if (!heard && reel.src) reel.currentTime = 0; // Hear the music from its start the first time
+        heard = true;
+        wanted = true;
+        visible = true;
+      }
+      soundLabel(); label(); sync();
+    });
     toggle.addEventListener("click", function () { wanted = !wanted; label(); sync(); });
     if (document.readyState === "complete") start(); else window.addEventListener("load", start);
   }

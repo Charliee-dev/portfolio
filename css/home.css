@@ -40,12 +40,15 @@
 .showreel { padding-top: var(--section); }
 .reel { position: relative; }
 .reel video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--rule); border-radius: var(--radius-card); background: #000; }
-.reel-toggle {
-  position: absolute; right: clamp(10px, 1.4vw, 24px); bottom: clamp(10px, 1.4vw, 24px); z-index: 1; min-width: 76px; min-height: 44px; padding: 8px 18px;
+.reel-controls { position: absolute; right: clamp(10px, 1.4vw, 24px); bottom: clamp(10px, 1.4vw, 24px); z-index: 1; display: flex; gap: 8px; }
+.reel-controls[hidden] { display: none; }
+.reel-button {
+  min-width: 76px; min-height: 44px; padding: 8px 18px;
   border: 1px solid #6e6e73; border-radius: 999px; background: #1d1d1f; color: var(--text); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; transition: border-color .2s;
 }
-.reel-toggle:hover { border-color: var(--text); }
-@media (max-width: 860px) { .reel-toggle { position: static; display: block; margin: 12px 0 0 auto; } .reel-toggle[hidden] { display: none; } }
+.reel-button:hover { border-color: var(--text); }
+@media (max-width: 860px) { .reel-controls { position: static; justify-content: flex-end; margin-top: 12px; } }
+.reel-sound { min-width: 148px; }
 
 /* ---------- Projects ---------- */
 .projects { padding-top: var(--section); }
