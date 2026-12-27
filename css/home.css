@@ -36,6 +36,17 @@
 .demo-steps button[aria-pressed="true"] { color: var(--text); border-color: var(--accent-light); }
 .demo-note { margin-top: 16px; color: var(--muted); font-size: 16px; line-height: 1.45; min-height: 4.4em; }
 
+/* ---------- Showreel ---------- */
+.showreel { padding-top: var(--section); }
+.reel { position: relative; }
+.reel video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--rule); border-radius: var(--radius-card); background: #000; }
+.reel-toggle {
+  position: absolute; right: clamp(10px, 1.4vw, 24px); bottom: clamp(10px, 1.4vw, 24px); z-index: 1; min-width: 76px; min-height: 44px; padding: 8px 18px;
+  border: 1px solid #6e6e73; border-radius: 999px; background: #1d1d1f; color: var(--text); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; transition: border-color .2s;
+}
+.reel-toggle:hover { border-color: var(--text); }
+@media (max-width: 860px) { .reel-toggle { position: static; display: block; margin: 12px 0 0 auto; } .reel-toggle[hidden] { display: none; } }
+
 /* ---------- Projects ---------- */
 .projects { padding-top: var(--section); }
 .projects-page .projects { padding-top: clamp(32px, 4vw, 72px); }

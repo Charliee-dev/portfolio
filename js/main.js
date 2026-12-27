@@ -3,7 +3,7 @@
  * 1. Home: step through the Velix transfer on the phone.
  * 2. Case studies: highlight the current section in the section menu.
  * 3. Case studies: open any screen larger in a dialog.
- * 4. Contact: copy the email address. 5. Back to top. 6. Page zoom is blocked.
+ * 4. Contact: copy the email address. Home: play the showreel. 5. Back to top. 6. Page zoom is blocked.
  */
 (function () {
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -110,6 +110,40 @@
         timer = setTimeout(function () { copy.textContent = "Copy email"; status.textContent = ""; }, 2500);
       });
     });
+  }
+
+  // Showreel: loads after the page, then loops while it is on screen.
+  // Visitors who prefer less motion or save data press Play instead.
+  var reel = document.querySelector(".reel video");
+  if (reel) {
+    var toggle = document.querySelector(".reel-toggle");
+    var saveData = navigator.connection && navigator.connection.saveData;
+    var wanted = !reduce && !saveData;
+    var visible = false;
+    var sync = function () {
+      if (wanted && visible) {
+        if (!reel.src) reel.src = window.innerWidth > 860 ? reel.dataset.large : reel.dataset.small;
+        reel.play().catch(function (error) {
+          if (error.name === "NotAllowedError") { wanted = false; label(); }
+        });
+      } else {
+        reel.pause();
+      }
+    };
+    var label = function () {
+      toggle.textContent = wanted ? "Pause" : "Play";
+      toggle.setAttribute("aria-label", (wanted ? "Pause" : "Play") + " showreel");
+    };
+    var start = function () {
+      new IntersectionObserver(function (entries) {
+        visible = entries[entries.length - 1].isIntersecting;
+        sync();
+      }).observe(reel);
+    };
+    label();
+    toggle.hidden = false;
+    toggle.addEventListener("click", function () { wanted = !wanted; label(); sync(); });
+    if (document.readyState === "complete") start(); else window.addEventListener("load", start);
   }
 
   // 5. Back to top
