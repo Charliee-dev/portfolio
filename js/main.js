@@ -14,13 +14,21 @@
     var buttons = Array.from(steps.querySelectorAll("button"));
     var shots = document.querySelectorAll(".phone img");
     var note = document.querySelector(".demo-note");
+    var phone = document.querySelector(".phone");
     steps.hidden = false;
+    document.querySelector(".demo-hint").hidden = false;
     buttons.forEach(function (button, i) {
       button.addEventListener("click", function () {
         buttons.forEach(function (b, j) { b.setAttribute("aria-pressed", String(i === j)); });
         shots.forEach(function (img, j) { img.classList.toggle("is-active", i === j); });
         note.textContent = button.dataset.note;
       });
+    });
+    // Tapping the phone goes to the next step. Keyboard users have the same steps as buttons.
+    phone.classList.add("is-tappable");
+    phone.addEventListener("click", function () {
+      var now = buttons.findIndex(function (b) { return b.getAttribute("aria-pressed") === "true"; });
+      buttons[(now + 1) % buttons.length].click();
     });
   }
 
