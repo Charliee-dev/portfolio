@@ -50,11 +50,11 @@
 .reel-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .reel-controls[hidden] { display: none; }
 .reel-button {
-  min-width: 76px; min-height: 44px; padding: 8px 18px;
-  border: 1px solid #6e6e73; border-radius: 999px; background: #1d1d1f; color: var(--text); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; transition: border-color .2s;
+  display: grid; place-items: center; width: 48px; height: 48px; padding: 0;
+  border: 1px solid #6e6e73; border-radius: 50%; background: #1d1d1f; color: var(--text); cursor: pointer; transition: border-color .2s;
 }
 .reel-button:hover { border-color: var(--text); }
-.reel-sound { min-width: 148px; }
+.reel-button:not(.is-on) .when-on, .reel-button.is-on .when-off { display: none; }
 
 /* ---------- Projects ---------- */
 .projects { padding-top: var(--section); }

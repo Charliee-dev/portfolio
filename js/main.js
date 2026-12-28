@@ -141,9 +141,14 @@
         reel.pause();
       }
     };
+    // The icon follows the class; the name is read aloud and shown on hover.
+    var name = function (button, on, text) {
+      button.classList.toggle("is-on", on);
+      button.setAttribute("aria-label", text);
+      button.title = text;
+    };
     var label = function () {
-      toggle.textContent = wanted ? "Pause" : "Play";
-      toggle.setAttribute("aria-label", (wanted ? "Pause" : "Play") + " showreel");
+      name(toggle, wanted, (wanted ? "Pause" : "Play") + " showreel");
     };
     var start = function () {
       new IntersectionObserver(function (entries) {
@@ -152,7 +157,7 @@
       }).observe(reel);
     };
     var soundLabel = function () {
-      sound.textContent = reel.muted ? "Turn sound on" : "Turn sound off";
+      name(sound, !reel.muted, reel.muted ? "Turn sound on" : "Turn sound off");
     };
     label();
     soundLabel();
