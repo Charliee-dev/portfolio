@@ -19,7 +19,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/tokens.css?v=20261225a" />
   <link rel="stylesheet" href="css/base.css?v=20261225a" />
-  <link rel="stylesheet" href="css/home.css?v=20261228b" />
+  <link rel="stylesheet" href="css/home.css?v=20261228c" />
   <link rel="stylesheet" href="css/motion.css?v=20261225a" />
   <script src="js/intro.js?v=20261225a"></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Chiranjeev Deka", "jobTitle": "UI/UX Designer", "url": "https://chiranjeevdeka.com/", "email": "mailto:chiranjeevdeka@proton.me", "address": {"@type": "PostalAddress", "addressLocality": "Guwahati", "addressCountry": "IN"}, "sameAs": ["https://www.linkedin.com/in/chiranjeevdekauiux/", "https://www.instagram.com/chiranjeev.uiux/", "https://github.com/Charliee-dev"]}</script>
@@ -55,24 +55,11 @@
         </div>
         <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to remote, based in Guwahati, India</p>
       </div>
-      <div class="demo" role="group" aria-labelledby="demo-title">
-        <div class="phone">
-            <img class="is-active" fetchpriority="high" src="assets/velix/amount.webp" alt="Velix: Transfer, enter amount screen" width="393" height="852" decoding="async" />
-            <img src="assets/velix/review.webp" alt="Velix: Review transfer screen" width="393" height="852" decoding="async" />
-            <img src="assets/velix/confirming.webp" alt="Velix: Confirming transfer screen" width="393" height="852" decoding="async" />
-            <img src="assets/velix/success.webp" alt="Velix: Transfer successful screen" width="393" height="852" decoding="async" />
-            <img src="assets/velix/failed.webp" alt="Velix: Transfer failed screen" width="393" height="852" decoding="async" />
-        </div>
-        <div>
-          <h2 class="demo-title" id="demo-title">Send money in Velix, my banking app</h2>
-          <ul class="demo-steps" hidden>
-              <li><button type="button" aria-pressed="true" data-note="Quick-amount chips and a clear transfer-type selector.">Enter amount</button></li>
-              <li><button type="button" aria-pressed="false" data-note="One last check before any money moves.">Review</button></li>
-              <li><button type="button" aria-pressed="false" data-note="A slow network never looks like a frozen app.">Confirming</button></li>
-              <li><button type="button" aria-pressed="false" data-note="A green tick, full details and a reference ID.">Success</button></li>
-              <li><button type="button" aria-pressed="false" data-note="What went wrong, and what to do next.">Failed</button></li>
-          </ul>
-          <p class="demo-note" aria-live="polite">Quick-amount chips and a clear transfer-type selector.</p>
+      <div class="reel">
+        <video muted loop playsinline disablepictureinpicture preload="none" width="1920" height="1080" poster="assets/showreel/poster.webp?v=20261228a" data-large="assets/showreel/portfolio-video.mp4?v=20261228a" data-small="assets/showreel/portfolio-video-phone.mp4?v=20261228a" aria-label="Showreel of my work: this portfolio, the Velix banking app, the Noire online store and the SwiftSeed download app. Music and sound effects, no speech."></video>
+        <div class="reel-controls" hidden>
+          <button class="reel-button reel-sound" type="button">Turn sound on</button>
+          <button class="reel-button reel-toggle" type="button">Pause</button>
         </div>
       </div>
     </section>
@@ -114,16 +101,25 @@
         </article>
     </section>
 
-    <section class="showreel wrap" aria-labelledby="showreel-title">
-      <h2 class="section-title" id="showreel-title">Showreel</h2>
-      <div class="reel">
-        <video muted loop playsinline disablepictureinpicture preload="none" width="1920" height="1080" poster="assets/showreel/poster.webp?v=20261228a" data-large="assets/showreel/portfolio-video.mp4?v=20261228a" data-small="assets/showreel/portfolio-video-phone.mp4?v=20261228a" aria-label="Showreel of my work: this portfolio, the Velix banking app, the Noire online store and the SwiftSeed download app. Music and sound effects, no speech."></video>
+    <section class="try wrap">
+      <h2 class="section-title" id="demo-title">Send money in Velix, my banking app</h2>
+      <div class="demo" role="group" aria-labelledby="demo-title">
+        <div class="phone">
+            <img class="is-active" src="assets/velix/amount.webp" alt="Velix: Transfer, enter amount screen" width="393" height="852" loading="lazy" decoding="async" />
+            <img src="assets/velix/review.webp" alt="Velix: Review transfer screen" width="393" height="852" loading="lazy" decoding="async" />
+            <img src="assets/velix/confirming.webp" alt="Velix: Confirming transfer screen" width="393" height="852" loading="lazy" decoding="async" />
+            <img src="assets/velix/success.webp" alt="Velix: Transfer successful screen" width="393" height="852" loading="lazy" decoding="async" />
+            <img src="assets/velix/failed.webp" alt="Velix: Transfer failed screen" width="393" height="852" loading="lazy" decoding="async" />
+        </div>
         <div>
-          <p class="reel-summary">A 42-second look at this website, Velix, Noire and SwiftSeed.</p>
-          <div class="reel-controls" hidden>
-            <button class="reel-button reel-sound" type="button">Turn sound on</button>
-            <button class="reel-button reel-toggle" type="button">Pause</button>
-          </div>
+          <ul class="demo-steps" hidden>
+              <li><button type="button" aria-pressed="true" data-note="Quick-amount chips and a clear transfer-type selector.">Enter amount</button></li>
+              <li><button type="button" aria-pressed="false" data-note="One last check before any money moves.">Review</button></li>
+              <li><button type="button" aria-pressed="false" data-note="A slow network never looks like a frozen app.">Confirming</button></li>
+              <li><button type="button" aria-pressed="false" data-note="A green tick, full details and a reference ID.">Success</button></li>
+              <li><button type="button" aria-pressed="false" data-note="What went wrong, and what to do next.">Failed</button></li>
+          </ul>
+          <p class="demo-note" aria-live="polite">Quick-amount chips and a clear transfer-type selector.</p>
         </div>
       </div>
     </section>
