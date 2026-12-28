@@ -19,7 +19,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/tokens.css?v=20261225a" />
   <link rel="stylesheet" href="css/base.css?v=20261225a" />
-  <link rel="stylesheet" href="css/home.css?v=20261228e" />
+  <link rel="stylesheet" href="css/home.css?v=20261228f" />
   <link rel="stylesheet" href="css/motion.css?v=20261225a" />
   <script src="js/intro.js?v=20261225a"></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Chiranjeev Deka", "jobTitle": "UI/UX Designer", "url": "https://chiranjeevdeka.com/", "email": "mailto:chiranjeevdeka@proton.me", "address": {"@type": "PostalAddress", "addressLocality": "Guwahati", "addressCountry": "IN"}, "sameAs": ["https://www.linkedin.com/in/chiranjeevdekauiux/", "https://www.instagram.com/chiranjeev.uiux/", "https://github.com/Charliee-dev"]}</script>
@@ -58,8 +58,14 @@
       <div class="reel">
         <video muted loop playsinline disablepictureinpicture preload="none" width="1920" height="1080" poster="assets/showreel/poster.webp?v=20261228a" data-large="assets/showreel/portfolio-video.mp4?v=20261228a" data-small="assets/showreel/portfolio-video-phone.mp4?v=20261228a" aria-label="Showreel of my work: this portfolio, the Velix banking app, the Noire online store and the SwiftSeed download app. Music and sound effects, no speech."></video>
         <div class="reel-controls" hidden>
-          <button class="reel-button reel-sound" type="button">Turn sound on</button>
-          <button class="reel-button reel-toggle" type="button">Pause</button>
+          <button class="reel-button reel-sound" type="button" aria-label="Turn sound on">
+            <svg class="when-off" viewBox="0 0 24 24" width="27" height="27" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <svg class="when-on" viewBox="0 0 24 24" width="27" height="27" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a7.8 7.8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+          <button class="reel-button reel-toggle is-on" type="button" aria-label="Pause showreel">
+            <svg class="when-off" viewBox="0 0 24 24" width="27" height="27" aria-hidden="true" focusable="false"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <svg class="when-on" viewBox="0 0 24 24" width="27" height="27" aria-hidden="true" focusable="false"><path d="M7 5.5h3.2v13H7zM13.8 5.5H17v13h-3.2z" fill="currentColor"/></svg>
+          </button>
         </div>
       </div>
     </section>
@@ -211,6 +217,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261228d" defer></script>
+  <script src="js/main.js?v=20261228e" defer></script>
 </body>
 </html>
