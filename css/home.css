@@ -38,16 +38,20 @@
 
 /* ---------- Showreel ---------- */
 .showreel { padding-top: var(--section); }
-.reel { position: relative; }
+/* Same columns as a project, so the video lines up with the covers above it. */
+.reel {
+  display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); align-items: center;
+  gap: 24px clamp(32px, 4.5vw, 88px); margin-top: clamp(36px, 4vw, 72px);
+}
+.reel-summary { color: var(--muted); max-width: 48ch; }
 .reel video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--rule); border-radius: var(--radius-card); background: #000; }
-.reel-controls { position: absolute; right: clamp(10px, 1.4vw, 24px); bottom: clamp(10px, 1.4vw, 24px); z-index: 1; display: flex; gap: 8px; }
+.reel-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
 .reel-controls[hidden] { display: none; }
 .reel-button {
   min-width: 76px; min-height: 44px; padding: 8px 18px;
   border: 1px solid #6e6e73; border-radius: 999px; background: #1d1d1f; color: var(--text); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; transition: border-color .2s;
 }
 .reel-button:hover { border-color: var(--text); }
-@media (max-width: 860px) { .reel-controls { position: static; justify-content: flex-end; margin-top: 12px; } }
 .reel-sound { min-width: 148px; }
 
 /* ---------- Projects ---------- */
@@ -104,7 +108,7 @@
   .demo { justify-content: start; grid-template-columns: auto minmax(0, 260px); }
 }
 @media (max-width: 860px) {
-  .project, .about { grid-template-columns: minmax(0, 1fr); }
+  .project, .reel, .about { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 760px) {
   .demo { grid-template-columns: auto minmax(0, 1fr); gap: 0 26px; padding-left: 8px; }
