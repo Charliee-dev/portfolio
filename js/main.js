@@ -120,7 +120,8 @@
     });
   }
 
-  // Showreel: loads after the page, then loops while it is on screen.
+  // Showreel: starts as soon as it is on screen, then loops while it stays there.
+  // Both files are 1080p, so the lighter one is used unless the player is wider than that.
   // It starts silent, as browsers require; the sound button restarts it with music.
   // Visitors who prefer less motion or save data press Play instead.
   var reel = document.querySelector(".reel video");
@@ -131,9 +132,10 @@
     var saveData = navigator.connection && navigator.connection.saveData;
     var wanted = !reduce && !saveData;
     var visible = false;
+    var large = reel.clientWidth * window.devicePixelRatio > 1920;
     var sync = function () {
       if (wanted && visible) {
-        if (!reel.src) reel.src = window.innerWidth > 860 ? reel.dataset.large : reel.dataset.small;
+        if (!reel.src) reel.src = large ? reel.dataset.large : reel.dataset.small;
         reel.play().catch(function (error) {
           if (error.name === "NotAllowedError") { wanted = false; label(); }
         });
@@ -173,7 +175,7 @@
       soundLabel(); label(); sync();
     });
     toggle.addEventListener("click", function () { wanted = !wanted; label(); sync(); });
-    if (document.readyState === "complete") start(); else window.addEventListener("load", start);
+    start();
   }
 
   // 5. Back to top
