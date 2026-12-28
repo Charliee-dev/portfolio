@@ -10,23 +10,32 @@
 @keyframes intro-out { to { opacity: 0; visibility: hidden; } }
 @keyframes rise-in { from { opacity: 0; transform: translateY(16px); } }
 
-/* ---------- Hero: statement + a transfer you can step through ---------- */
+/* ---------- Hero: statement + showreel ---------- */
 .hero {
-  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
-  gap: 48px clamp(40px, 5vw, 110px); padding-block: clamp(24px, 2.5vw, 56px) 0;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center;
+  gap: 48px clamp(40px, 4.5vw, 88px); padding-block: clamp(24px, 2.5vw, 56px) 0;
 }
-.hero h1 { font-size: clamp(32px, 3.5vw, 64px); line-height: 1.14; letter-spacing: -0.025em; max-width: 19em; }
+.hero h1 { font-size: clamp(32px, 3.1vw, 60px); line-height: 1.14; letter-spacing: -0.025em; max-width: 19em; }
 .hero .actions { margin-top: clamp(28px, 2.6vw, 48px); }
 .hero .status { margin-top: clamp(28px, 2.6vw, 48px); }
 
-.demo { display: grid; grid-template-columns: auto 200px; gap: 0 32px; align-items: center; }
+/* ---------- A Velix transfer you can step through ---------- */
+.try { padding-top: var(--section); }
+@media (min-width: 981px) {
+  /* Title on the left; the phone starts on the same line as the showreel above it. */
+  .try { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; column-gap: clamp(40px, 4.5vw, 88px); }
+  .try .demo { margin-top: 0; }
+  .try .section-title { max-width: 12em; }
+}
+.demo { display: grid; grid-template-columns: auto minmax(0, 300px); gap: 0 clamp(32px, 4.5vw, 88px); align-items: center; justify-content: start; margin-top: clamp(36px, 4vw, 72px); padding-left: 8px; }
 .phone {
   position: relative; width: clamp(250px, min(20vw, 36vh), 350px); aspect-ratio: 393 / 852; overflow: hidden;
   border-radius: 40px; background: var(--surface); box-shadow: 0 0 0 7px #1d1d1f, 0 0 0 8px #6e6e73;
 }
 .phone img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; }
+.phone.is-tappable { cursor: pointer; }
 .phone img.is-active { opacity: 1; visibility: visible; }
-.demo-title { font-size: 17px; line-height: 1.4; margin-bottom: 12px; }
+.demo-hint { margin-top: 16px; color: var(--muted); max-width: 48ch; }
 .demo-steps button {
   display: block; width: 100%; min-height: 44px; padding: 8px 0 8px 16px; text-align: left; cursor: pointer;
   background: none; border: 0; border-left: 2px solid var(--rule); color: var(--muted); font-weight: 600;
@@ -37,17 +46,14 @@
 .demo-note { margin-top: 16px; color: var(--muted); font-size: 16px; line-height: 1.45; min-height: 4.4em; }
 
 /* ---------- Showreel ---------- */
-.showreel { padding-top: var(--section); }
-.reel { position: relative; }
 .reel video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--rule); border-radius: var(--radius-card); background: #000; }
-.reel-controls { position: absolute; right: clamp(10px, 1.4vw, 24px); bottom: clamp(10px, 1.4vw, 24px); z-index: 1; display: flex; gap: 8px; }
+.reel-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .reel-controls[hidden] { display: none; }
 .reel-button {
   min-width: 76px; min-height: 44px; padding: 8px 18px;
   border: 1px solid #6e6e73; border-radius: 999px; background: #1d1d1f; color: var(--text); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; transition: border-color .2s;
 }
 .reel-button:hover { border-color: var(--text); }
-@media (max-width: 860px) { .reel-controls { position: static; justify-content: flex-end; margin-top: 12px; } }
 .reel-sound { min-width: 148px; }
 
 /* ---------- Projects ---------- */
@@ -97,19 +103,17 @@
 /* ---------- Smaller screens ---------- */
 @media (max-width: 1240px) {
   .hero { column-gap: 40px; }
-  .demo { grid-template-columns: auto 168px; column-gap: 26px; }
 }
 @media (max-width: 980px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
-  .demo { justify-content: start; grid-template-columns: auto minmax(0, 260px); }
 }
 @media (max-width: 860px) {
   .project, .about { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 760px) {
-  .demo { grid-template-columns: auto minmax(0, 1fr); gap: 0 26px; padding-left: 8px; }
+  .demo { grid-template-columns: auto minmax(0, 1fr); gap: 0 26px; }
   .phone { width: min(47vw, 230px); border-radius: 28px; }
-  .demo-title, .demo-note { font-size: 15px; }
+  .demo-note { font-size: 15px; }
   .demo-steps button { font-size: 16px; padding-left: 12px; letter-spacing: -0.01em; white-space: nowrap; }
   .hero .status { font-size: 16px; letter-spacing: -0.01em; }
   .demo-note { min-height: 6em; }
